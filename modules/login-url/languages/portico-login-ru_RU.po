@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Own sign-in address"
+msgstr "Свой адрес входа"
+
+msgid "The sign-in page opens only at your address. The standard addresses (wp-login.php, wp-admin for guests, /login, /admin) lead elsewhere."
+msgstr "Страница входа открывается только по вашему адресу. Стандартные адреса (wp-login.php, wp-admin для гостей, /login, /admin) ведут в другое место."
+
+msgid "Sign-in address"
+msgstr "Адрес входа"
+
+msgid "The part after the site address: 5–60 lowercase letters, digits and hyphens. Empty — the standard address stays. Save the new address before you sign out."
+msgstr "Часть после адреса сайта: 5–60 строчных латинских букв, цифр и дефисов. Пусто — остаётся стандартный адрес. Сохраните новый адрес до выхода."
+
+msgid "Where the standard addresses lead"
+msgstr "Куда ведут стандартные адреса"
+
+msgid "If the site has no public sign-in page, that option leads to the home page."
+msgstr "Если публичной страницы входа на сайте нет, этот вариант ведёт на главную."
+
+msgid "\"Page not found\""
+msgstr "«Страница не найдена»"
+
+msgid "Home page"
+msgstr "Главная"
+
+msgid "Public sign-in page"
+msgstr "Публичная страница входа"
+
+msgid "Address below"
+msgstr "Адрес ниже"
+
+msgid "Address to lead to"
+msgstr "Адрес для перехода"
+
+msgid "Use 5–60 lowercase letters, digits and hyphens."
+msgstr "Нужно 5–60 строчных латинских букв, цифр и дефисов."
+
+msgid "Turn on pretty permalinks first: Settings → Permalinks."
+msgstr "Сначала включите понятные адреса: «Настройки» → «Постоянные ссылки»."
+
+msgid "This address is already used or too easy to guess."
+msgstr "Этот адрес уже занят или его легко угадать."
+
+msgid "Enter the address."
+msgstr "Введите адрес."
+
+msgid "This address leads back to the sign-in page. Choose another one."
+msgstr "Этот адрес ведёт обратно на страницу входа. Выберите другой."
+
+msgid "The sign-in page is here, save this address:"
+msgstr "Страница входа здесь, сохраните этот адрес:"

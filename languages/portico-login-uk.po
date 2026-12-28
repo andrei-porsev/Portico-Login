@@ -1,0 +1,251 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "One secure sign-in for the whole site. Every feature is a separate module that can be switched on and off."
+msgstr "Єдиний захищений вхід для всього сайту. Кожна можливість — окремий модуль, який можна ввімкнути й вимкнути."
+
+msgid "Overview"
+msgstr "Огляд"
+
+msgid "Sign-in"
+msgstr "Вхід"
+
+msgid "Protection"
+msgstr "Захист"
+
+msgid "Two-factor"
+msgstr "Другий фактор"
+
+msgid "Passwords"
+msgstr "Паролі"
+
+msgid "Display"
+msgstr "Відображення"
+
+msgid "Design"
+msgstr "Оформлення"
+
+msgid "Integrations"
+msgstr "Інтеграції"
+
+msgid "Log"
+msgstr "Журнал"
+
+msgid "Sign-in and protection"
+msgstr "Вхід і захист"
+
+msgid "Secure sign-in"
+msgstr "Захищений вхід"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "You are not allowed to change these settings."
+msgstr "У вас немає прав змінювати ці налаштування."
+
+msgid "Unknown section."
+msgstr "Невідомий розділ."
+
+msgid "On"
+msgstr "Увімк."
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "Plugin stopped"
+msgstr "Плагін зупинено"
+
+msgid "Plugin running"
+msgstr "Плагін працює"
+
+msgid "Plugin sections"
+msgstr "Розділи плагіна"
+
+msgid "The plugin is stopped by the %s constant in wp-config.php. No module is running; settings can still be changed."
+msgstr "Плагін зупинено константою %s у wp-config.php. Жоден модуль не працює, але налаштування можна змінювати."
+
+msgid "This version of the plugin has nothing to set up here yet."
+msgstr "У цій версії плагіна тут поки нічого налаштовувати."
+
+msgid "These modules were not saved and keep their previous settings:"
+msgstr "Ці модулі не збережено, у них залишилися попередні налаштування:"
+
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+msgid "Save settings"
+msgstr "Зберегти налаштування"
+
+msgid "Modules"
+msgstr "Модулі"
+
+msgid "Running: %1$d of %2$d"
+msgstr "Працює: %1$d з %2$d"
+
+msgid "No modules are installed. The plugin does not change sign-in or protect the site yet."
+msgstr "Модулів немає. Плагін поки не змінює вхід і не захищає сайт."
+
+msgid "Running"
+msgstr "Працює"
+
+msgid "Not running"
+msgstr "Не працює"
+
+msgid "If you cannot sign in"
+msgstr "Якщо не вдається увійти"
+
+msgid "Stop the plugin: add this line to wp-config.php"
+msgstr "Зупинити плагін: додайте цей рядок у wp-config.php"
+
+msgid "See the state of modules in WP-CLI"
+msgstr "Переглянути стан модулів у WP-CLI"
+
+msgid "Turn off one module in WP-CLI"
+msgstr "Вимкнути один модуль у WP-CLI"
+
+msgid "Reset all settings to defaults in WP-CLI"
+msgstr "Скинути всі налаштування до початкових у WP-CLI"
+
+msgid "The value is missing."
+msgstr "Немає значення."
+
+msgid "Enter a whole number from %1$d to %2$d."
+msgstr "Введіть ціле число від %1$d до %2$d."
+
+msgid "Choose one of the listed options."
+msgstr "Виберіть один із варіантів у списку."
+
+msgid "Enter a valid email address."
+msgstr "Введіть правильну адресу email."
+
+msgid "Enter a full address that starts with https://"
+msgstr "Введіть повну адресу, яка починається з https://"
+
+msgid "Enter a color such as #00e5ff."
+msgstr "Введіть колір, наприклад #00e5ff."
+
+msgid "Show the sign-in address or return the standard one in WP-CLI"
+msgstr "Показати адресу входу або повернути стандартну у WP-CLI"
+
+msgid "Remove locks after wrong attempts in WP-CLI"
+msgstr "Зняти блокування після невдалих спроб у WP-CLI"
+
+msgid "New sign-ins are closed: these modules are on but do not work: %s. Restore their files or turn them off."
+msgstr "Нові входи закрито: ці модулі ввімкнено, але вони не працюють: %s. Відновіть їхні файли або вимкніть їх."
+
+msgid "This account needs one more verification step. Sign in on the website."
+msgstr "Для цього облікового запису потрібен ще один крок перевірки. Увійдіть на сайті."
+
+msgid "Wrong email or password."
+msgstr "Неправильний email або пароль."
+
+msgid "Sign-in is temporarily unavailable. Please contact the site administrator."
+msgstr "Вхід тимчасово недоступний. Зверніться до адміністратора сайту."
+
+msgid "The form has expired. Please try again."
+msgstr "Термін дії форми минув. Спробуйте ще раз."
+
+msgid "Enter your email."
+msgstr "Введіть email."
+
+msgid "Enter your password."
+msgstr "Введіть пароль."
+
+msgid "The code is not correct."
+msgstr "Код неправильний."
+
+msgid "The sign-in has expired. Enter your email and password again."
+msgstr "Час на вхід минув. Введіть email і пароль ще раз."
+
+msgid "Registration is closed."
+msgstr "Реєстрацію закрито."
+
+msgid "Someone tried to create an account with this email on %s."
+msgstr "Хтось намагався створити обліковий запис із цим email на %s."
+
+msgid "You already have an account. If you do not remember the password, request a new one on the sign-in page."
+msgstr "У вас уже є обліковий запис. Якщо не пам’ятаєте пароль, запросіть новий на сторінці входу."
+
+msgid "If it was not you, ignore this email."
+msgstr "Якщо це були не ви, нічого робити не потрібно."
+
+msgid "[%s] You already have an account"
+msgstr "[%s] У вас уже є обліковий запис"
+
+msgid "Enter a new password."
+msgstr "Введіть новий пароль."
+
+msgid "The passwords do not match."
+msgstr "Паролі не збігаються."
+
+msgid "This link is not valid or has expired. Request a new one."
+msgstr "Посилання недійсне або застаріло. Запросіть нове."
+
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr "Перевірте пошту. Якщо адресу вказано правильно, ми надіслали лист із подальшими кроками."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Перевірте пошту. Якщо для цієї адреси є обліковий запис, ми надіслали посилання для нового пароля."
+
+msgid "The password has been changed. Sign in with the new password."
+msgstr "Пароль змінено. Увійдіть із новим паролем."
+
+msgid "You have signed in."
+msgstr "Ви увійшли."
+
+msgid "Your session has expired. Sign in to continue where you left off."
+msgstr "Сеанс завершився. Увійдіть, щоб продовжити з того самого місця."
+
+msgid "You are signed out."
+msgstr "Ви вийшли."
+
+msgid "Sign in"
+msgstr "Увійти"
+
+msgid "Confirm it is you"
+msgstr "Підтвердьте, що це ви"
+
+msgid "Create an account"
+msgstr "Створити обліковий запис"
+
+msgid "Reset password"
+msgstr "Відновлення пароля"
+
+msgid "New password"
+msgstr "Новий пароль"
+
+msgid "Forgot your password?"
+msgstr "Забули пароль?"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Remember me"
+msgstr "Запам’ятати мене"
+
+msgid "Enter your email. We will send a link to set a new password."
+msgstr "Введіть email. Ми надішлемо посилання, щоб задати новий пароль."
+
+msgid "Send the link"
+msgstr "Надіслати посилання"
+
+msgid "Enter your email. We will send a link to set a password."
+msgstr "Введіть email. Ми надішлемо посилання, щоб задати пароль."
+
+msgid "Repeat the new password"
+msgstr "Повторіть новий пароль"
+
+msgid "Save the password"
+msgstr "Зберегти пароль"
+
+msgid "Continue"
+msgstr "Продовжити"

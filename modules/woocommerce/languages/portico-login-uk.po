@@ -1,0 +1,34 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "Sign-in, registration and password reset in the customer account use the screens of this plugin. Customers manage the second step in their account details. Whether registration is open is decided by the WooCommerce setting."
+msgstr "Вхід, реєстрація та відновлення пароля в кабінеті покупця працюють через екрани цього плагіна. Другим фактором покупець керує в даних облікового запису. Чи відкрита реєстрація, визначає налаштування WooCommerce."
+
+msgid "Registration is closed."
+msgstr "Реєстрацію закрито."
+
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr "Перевірте пошту. Якщо адресу вказано правильно, ми надіслали лист із подальшими кроками."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Перевірте пошту. Якщо для цієї адреси є обліковий запис, ми надіслали посилання для нового пароля."
+
+msgid "WooCommerce is not active, so this module does nothing."
+msgstr "WooCommerce не активний, тому модуль нічого не робить."
+
+msgid "The account page is not chosen in WooCommerce → Settings → Advanced, so the forms of WooCommerce stay in place."
+msgstr "Сторінку кабінету не вибрано в «WooCommerce → Налаштування → Додатково», тому залишаються форми WooCommerce."
+
+msgid "Already have an account?"
+msgstr "Уже маєте обліковий запис?"
+
+msgid "Sign in"
+msgstr "Увійти"

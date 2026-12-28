@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Own sign-in address"
+msgstr "Власна адреса входу"
+
+msgid "The sign-in page opens only at your address. The standard addresses (wp-login.php, wp-admin for guests, /login, /admin) lead elsewhere."
+msgstr "Сторінка входу відкривається лише за вашою адресою. Стандартні адреси (wp-login.php, wp-admin для гостей, /login, /admin) ведуть в інше місце."
+
+msgid "Sign-in address"
+msgstr "Адреса входу"
+
+msgid "The part after the site address: 5–60 lowercase letters, digits and hyphens. Empty — the standard address stays. Save the new address before you sign out."
+msgstr "Частина після адреси сайту: 5–60 малих латинських літер, цифр і дефісів. Порожньо — залишається стандартна адреса. Збережіть нову адресу до виходу."
+
+msgid "Where the standard addresses lead"
+msgstr "Куди ведуть стандартні адреси"
+
+msgid "If the site has no public sign-in page, that option leads to the home page."
+msgstr "Якщо публічної сторінки входу на сайті немає, цей варіант веде на головну."
+
+msgid "\"Page not found\""
+msgstr "«Сторінку не знайдено»"
+
+msgid "Home page"
+msgstr "Головна"
+
+msgid "Public sign-in page"
+msgstr "Публічна сторінка входу"
+
+msgid "Address below"
+msgstr "Адреса нижче"
+
+msgid "Address to lead to"
+msgstr "Адреса для переходу"
+
+msgid "Use 5–60 lowercase letters, digits and hyphens."
+msgstr "Потрібно 5–60 малих латинських літер, цифр і дефісів."
+
+msgid "Turn on pretty permalinks first: Settings → Permalinks."
+msgstr "Спочатку ввімкніть зрозумілі адреси: «Налаштування» → «Постійні посилання»."
+
+msgid "This address is already used or too easy to guess."
+msgstr "Ця адреса вже зайнята або її легко вгадати."
+
+msgid "Enter the address."
+msgstr "Введіть адресу."
+
+msgid "This address leads back to the sign-in page. Choose another one."
+msgstr "Ця адреса веде назад на сторінку входу. Виберіть іншу."
+
+msgid "The sign-in page is here, save this address:"
+msgstr "Сторінка входу тут, збережіть цю адресу:"

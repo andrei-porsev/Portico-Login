@@ -1,0 +1,193 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Second step at sign-in"
+msgstr "Другий фактор входу"
+
+msgid "After the password, sign-in asks for a code from Google Authenticator or another app. If the phone is lost, a backup code helps. Users who are not required to use it can turn it on in their profile."
+msgstr "Після пароля вхід запитує код із Google Authenticator або іншого застосунку. Якщо телефон загублено, допоможе резервний код. Кому другий фактор не обов’язковий, може ввімкнути його у профілі."
+
+msgid "Required for roles"
+msgstr "Обов’язковий для ролей"
+
+msgid "A user with one of these roles sets up the app at the next sign-in and cannot turn it off. Until then, anyone who knows the password can connect their own app, so ask these users to sign in soon."
+msgstr "Користувач з однією з цих ролей налаштує застосунок під час наступного входу і вимкнути його не зможе. До цього будь-хто, хто знає пароль, може підключити свій застосунок, тому попросіть цих користувачів увійти якнайшвидше."
+
+msgid "Allow a code by email instead of the app"
+msgstr "Дозволити код на пошту замість застосунку"
+
+msgid "Weaker than the app. Whoever gets into the mailbox can reset the password and receive the code too, so both steps depend on one mailbox. Only for users who have already set up the app."
+msgstr "Слабше за застосунок. Хто отримає доступ до пошти, зможе і скинути пароль, і отримати код: обидві перевірки залежать від однієї скриньки. Працює лише в тих, хто вже налаштував застосунок."
+
+msgid "The app can no longer be checked because the security keys of the site have changed. Use a backup code or contact the site administrator."
+msgstr "Код із застосунку більше не можна перевірити: на сайті змінилися ключі безпеки. Введіть резервний код або зверніться до адміністратора сайту."
+
+msgid "A code was sent less than a minute ago. Check your email or try again a little later."
+msgstr "Код надіслано менше хвилини тому. Перевірте пошту або повторіть трохи пізніше."
+
+msgid "Your code for %1$s: %2$s"
+msgstr "Ваш код для %1$s: %2$s"
+
+msgid "It works once, for 10 minutes. Do not give it to anyone."
+msgstr "Він діє 10 хвилин і спрацьовує один раз. Нікому його не повідомляйте."
+
+msgid "If it was not you, change your password: someone knows it."
+msgstr "Якщо це були не ви, змініть пароль: його хтось знає."
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Код для входу"
+
+msgid "The email could not be sent. Use the app or a backup code."
+msgstr "Лист не надіслано. Введіть код із застосунку або резервний код."
+
+msgid "The code is wrong, expired or already used. Wait for a new one in the app and try again."
+msgstr "Код неправильний, прострочений або вже використаний. Дочекайтеся нового коду в застосунку та спробуйте ще раз."
+
+msgid "The setup has expired. Start again and scan the new code."
+msgstr "Час налаштування минув. Почніть спочатку та відскануйте новий QR-код."
+
+msgid "Your account needs a second step at sign-in. Set it up once, it takes a minute."
+msgstr "Для вашого облікового запису потрібен другий фактор. Налаштуйте його один раз, це займе хвилину."
+
+msgid "Code from the app or from the email"
+msgstr "Код із застосунку або з листа"
+
+msgid "Code from the app"
+msgstr "Код із застосунку"
+
+msgid "No access to the app?"
+msgstr "Немає доступу до застосунку?"
+
+msgid "Backup code"
+msgstr "Резервний код"
+
+msgid "Send a code to %s"
+msgstr "Надіслати код на %s"
+
+msgid "1. Scan the code with Google Authenticator or another authenticator app."
+msgstr "1. Відскануйте QR-код у Google Authenticator або іншому застосунку для кодів."
+
+msgid "QR code for the authenticator app"
+msgstr "QR-код для застосунку"
+
+msgid "Open in the app on this phone"
+msgstr "Відкрити в застосунку на цьому телефоні"
+
+msgid "Or enter this key by hand:"
+msgstr "Або введіть цей ключ вручну:"
+
+msgid "2. Save the backup codes. Each one replaces the app once if the phone is lost. They will not be shown again."
+msgstr "2. Збережіть резервні коди. Якщо телефон загублено, кожен із них один раз замінить застосунок. Більше вони не з’являться."
+
+msgid "3. Enter the 6 digits shown in the app"
+msgstr "3. Введіть 6 цифр із застосунку"
+
+msgid "Copy all codes"
+msgstr "Скопіювати всі коди"
+
+msgid "Backup codes"
+msgstr "Резервні коди"
+
+msgid "Copied"
+msgstr "Скопійовано"
+
+msgid "Could not copy. The codes are selected, copy them by hand."
+msgstr "Не вдалося скопіювати. Коди виділено, скопіюйте їх вручну."
+
+msgid "The code is on its way. It works for 10 minutes, only in this browser."
+msgstr "Код надіслано. Він діє 10 хвилин і лише в цьому браузері."
+
+msgid "The form has expired. Please try again."
+msgstr "Форма застаріла. Спробуйте ще раз."
+
+msgid "Done. You are signed out on other devices. The next sign-in will ask for a code from the app."
+msgstr "Готово. На інших пристроях ви вийшли. Під час наступного входу знадобиться код із застосунку."
+
+msgid "Choose what to do."
+msgstr "Виберіть, що зробити."
+
+msgid "The second step is required for your account and cannot be turned off."
+msgstr "Для вашого облікового запису другий фактор обов’язковий, вимкнути його не можна."
+
+msgid "The second step is off. The next sign-in will ask only for the password."
+msgstr "Другий фактор вимкнено. Під час наступного входу знадобиться лише пароль."
+
+msgid "The password or the code is not correct. A code works only once: wait for a new one in the app."
+msgstr "Неправильний пароль або код. Код спрацьовує один раз: дочекайтеся нового в застосунку."
+
+msgid "The password is not correct."
+msgstr "Неправильний пароль."
+
+msgid "New backup codes. Save them now: they will not be shown again, and the previous ones no longer work."
+msgstr "Нові резервні коди. Збережіть їх зараз: більше вони не з’являться, а попередні вже не діють."
+
+msgid "Your current password"
+msgstr "Ваш поточний пароль"
+
+msgid "Continue"
+msgstr "Продовжити"
+
+msgid "The second step is on"
+msgstr "Другий фактор увімкнено"
+
+msgid "The second step is off"
+msgstr "Другий фактор вимкнено"
+
+msgid "After the password, sign-in will ask for a code from an app on your phone. A stolen password alone will not be enough to sign in."
+msgstr "Після пароля знадобиться код із застосунку на телефоні. Самого викраденого пароля для входу не вистачить."
+
+msgid "Connect another app or phone"
+msgstr "Підключити інший застосунок або телефон"
+
+msgid "Get new backup codes"
+msgstr "Отримати нові резервні коди"
+
+msgid "Turn off the second step"
+msgstr "Вимкнути другий фактор"
+
+msgid "Backup codes left: %d."
+msgstr "Залишилося резервних кодів: %d."
+
+msgid "What to do"
+msgstr "Що зробити"
+
+msgid "Manage the second step"
+msgstr "Керувати другим фактором"
+
+msgid "The second step is not required for: %s. Unless the app is set up, these accounts are protected only by a password."
+msgstr "Другий фактор не обов’язковий для: %s. Якщо застосунок не налаштовано, ці облікові записи захищає лише пароль."
+
+msgid "Change"
+msgstr "Змінити"
+
+msgid "Exceptions"
+msgstr "Винятки"
+
+msgid "These users may sign in with a password alone even if their role requires the second step. Whoever has set up the app is still asked for the code. Use it only for service accounts."
+msgstr "Ці користувачі можуть входити лише за паролем, навіть якщо для їхньої ролі другий фактор обов’язковий. Хто налаштував застосунок, код вводить усе одно. Використовуйте лише для службових облікових записів."
+
+msgid "Remove"
+msgstr "Прибрати"
+
+msgid "Email of the user"
+msgstr "Email користувача"
+
+msgid "Add an exception"
+msgstr "Додати виняток"
+
+msgid "You are not allowed to change these settings."
+msgstr "У вас немає прав змінювати ці налаштування."
+
+msgid "The exception has been removed."
+msgstr "Виняток прибрано."
+
+msgid "The exception has been added."
+msgstr "Виняток додано."
+
+msgid "There is no user with this email."
+msgstr "Користувача з такою поштою немає."

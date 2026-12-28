@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Too many attempts. Try again in %d min."
+msgstr "Забагато спроб. Повторіть через %d хв."
+
+msgid "Not an IP address or network: %s"
+msgstr "Це не IP-адреса і не підмережа: %s"
+
+msgid "Limit attempts"
+msgstr "Захист від підбору"
+
+msgid "After several wrong attempts the next one has to wait: one minute, then two, four and so on. Sign-in, password recovery, registration, REST and XML-RPC are counted. A device that has already signed in has its own counter, so a stranger cannot lock the owner out."
+msgstr "Після кількох невдалих спроб на наступну доведеться чекати: хвилину, потім дві, чотири і так далі. Враховуються вхід, відновлення пароля, реєстрація, REST і XML-RPC. Пристрій, з якого вже входили, має власний лічильник, тому стороння людина не може заблокувати власника."
+
+msgid "Attempts from one IP address"
+msgstr "Спроб з однієї IP-адреси"
+
+msgid "Attempts for one account"
+msgstr "Спроб на один обліковий запис"
+
+msgid "From all addresses together. The pause for an account is never longer than 15 minutes."
+msgstr "З усіх адрес разом. Пауза для облікового запису — не довше 15 хвилин."
+
+msgid "Longest pause, minutes"
+msgstr "Найдовша пауза, хвилин"
+
+msgid "Trusted proxies"
+msgstr "Довірені проксі"
+
+msgid "Leave empty if visitors connect to the server directly. Otherwise list the proxy addresses or networks, one per line: 10.0.0.1 or 10.0.0.0/8. The visitor address is taken from the header only for them."
+msgstr "Залиште порожнім, якщо відвідувачі підключаються до сервера напряму. Інакше вкажіть адреси або підмережі проксі, по одній у рядку: 10.0.0.1 або 10.0.0.0/8. Лише для них адреса відвідувача береться із заголовка."
+
+msgid "Header with the visitor address"
+msgstr "Заголовок з адресою відвідувача"

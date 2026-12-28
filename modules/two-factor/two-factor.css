@@ -1,0 +1,146 @@
+/* Second factor: extends assets/auth.css, colors come from the .portico variables. */
+
+.portico__qr {
+	display: block;
+	width: 100%;
+	max-width: 240px;
+	height: auto;
+	margin-inline: auto;
+}
+
+.portico .portico__key,
+.portico .portico__codes code {
+	padding: 0;
+	background: none;
+	color: var(--portico-text);
+	font-family: ui-monospace, "Cascadia Mono", "SF Mono", menlo, consolas, monospace;
+	font-size: 14px;
+}
+
+.portico .portico__key {
+	display: block;
+	margin-top: 4px;
+}
+
+.portico__codes-box {
+	padding: 12px;
+	border: 1px solid var(--portico-line);
+	border-radius: var(--portico-radius);
+}
+
+.portico__codes-head {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+/* A long message moves under the title. */
+.portico__codes-label {
+	display: flex;
+	flex: 1;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	column-gap: 12px;
+	min-width: 0;
+}
+
+.portico__codes-title {
+	font-weight: 600;
+}
+
+.portico__codes-status {
+	color: var(--portico-muted);
+	font-size: 14px;
+}
+
+.portico .portico__copy {
+	display: none;
+	flex: none;
+	place-items: center;
+	width: 44px;
+	height: 44px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--portico-line);
+	border-radius: var(--portico-radius);
+	background: transparent;
+	color: var(--portico-accent);
+	cursor: pointer;
+}
+
+/* The class is set by codes.js. */
+.portico-can-copy .portico .portico__copy {
+	display: grid;
+}
+
+.portico .portico__copy:hover {
+	border-color: currentcolor;
+}
+
+.portico .portico__copy:active {
+	opacity: 0.8;
+}
+
+.portico__copy-icon {
+	width: 20px;
+	height: 20px;
+	fill: none;
+	stroke: currentcolor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.portico__copy.is-done .portico__copy-icon:not(.portico__copy-icon--done),
+.portico__copy:not(.is-done) .portico__copy-icon--done {
+	display: none;
+}
+
+.portico .portico__codes {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(168px, 100%), 1fr));
+	gap: 4px 16px;
+	list-style: none;
+}
+
+.portico .portico__codes li {
+	margin: 0;
+}
+
+.portico__more summary {
+	padding-block: 10px;
+	color: var(--portico-accent);
+	cursor: pointer;
+}
+
+.portico__more summary:focus-visible {
+	outline: 2px solid var(--portico-focus);
+	outline-offset: 2px;
+}
+
+/* Two button classes: the order of styles differs between pages. */
+.portico .portico__button.portico__button--plain {
+	width: 100%;
+	margin-top: var(--portico-gap);
+	border-color: currentcolor;
+	background: transparent;
+	color: var(--portico-accent);
+}
+
+.portico__choice {
+	display: grid;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.portico__choice .portico__check {
+	min-height: 44px;
+}
+
+.portico--two-factor {
+	margin-top: 16px;
+}

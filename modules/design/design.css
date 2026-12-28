@@ -1,0 +1,442 @@
+/* Design of the portico screens: extends assets/auth.css. portico_design_css() outputs the --portico-frame-* values. */
+
+.portico-frame {
+	container: portico-frame / inline-size;
+	background: var(--portico-frame-bg);
+	color: var(--portico-frame-bg-text);
+	font-family: var(--portico-frame-font);
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.portico-frame *,
+.portico-frame *::before {
+	box-sizing: border-box;
+}
+
+/* One column: the brand on top, the form below it. In a narrow container they keep the same place on all screens. */
+.portico-frame__body {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	align-content: start;
+	justify-items: center;
+	background: linear-gradient(var(--portico-frame-angle), var(--portico-frame-bg), var(--portico-frame-bg-end));
+	overflow: clip;
+}
+
+.portico-frame--page .portico-frame__body {
+	min-block-size: 100vh;
+	min-block-size: 100dvh;
+}
+
+/* Opacity instead of a separate layer: the background color shows through the photo. */
+.portico-frame .portico-frame__photo {
+	position: absolute;
+	inset: 0;
+	inline-size: 100%;
+	max-inline-size: none;
+	block-size: 100%;
+	object-fit: cover;
+	opacity: var(--portico-frame-photo);
+}
+
+.portico-frame__brand {
+	position: relative;
+	display: grid;
+	justify-items: center;
+	inline-size: 100%;
+	padding: 16px 20px 20px;
+	text-align: center;
+}
+
+.portico-frame__mark {
+	position: relative;
+	display: grid;
+	place-items: center;
+	min-block-size: 132px;
+}
+
+.portico-frame .portico-frame__logo {
+	position: relative;
+	inline-size: auto;
+	max-inline-size: min(260px, 60cqi);
+	block-size: var(--portico-frame-logo);
+	box-sizing: content-box;
+	margin: -12px;
+	padding: 12px;
+	border-radius: 14px;
+	background: var(--portico-frame-plate);
+	object-fit: contain;
+}
+
+.portico-frame .portico-frame__name,
+.portico-frame .portico-frame__text {
+	position: relative;
+	margin: 0;
+}
+
+/* Backing in the background color: the name stays readable over the rings and the photo. Transparent on a gradient. */
+.portico-frame .portico-frame__name {
+	margin-block-start: 4px;
+	padding-inline: 8px;
+	background: var(--portico-frame-cover);
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 1.25;
+	overflow-wrap: anywhere;
+}
+
+.portico-frame .portico-frame__text {
+	display: none;
+	color: var(--portico-frame-bg-muted);
+}
+
+.portico-frame__form {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 420px);
+	gap: 16px;
+	justify-content: center;
+	inline-size: 100%;
+	padding: 0 12px 24px;
+}
+
+.portico-frame .portico-frame__note {
+	margin: 0;
+	color: var(--portico-frame-bg-muted);
+	font-size: 14px;
+	text-align: center;
+	overflow-wrap: anywhere;
+}
+
+/* Lock rings: the further sign-in goes, the more gaps line up with the beam. Sign-in, registration and recovery open the outer one. */
+.portico-frame__lock {
+	--portico-turn-1: 138deg;
+	--portico-turn-2: 74deg;
+	--portico-turn-3: 215deg;
+	--portico-beam: -224px;
+
+	position: absolute;
+	inset-block-start: 50%;
+	left: 50%;
+	inline-size: 1200px;
+	block-size: 1200px;
+	translate: -50% -50%;
+	scale: 0.7;
+	overflow: visible;
+	fill: none;
+	stroke: var(--portico-frame-ring);
+	stroke-width: 1;
+	pointer-events: none;
+}
+
+.portico-frame:has(.portico--step, .portico--reset) .portico-frame__lock {
+	--portico-turn-2: 0deg;
+	--portico-turn-3: 0deg;
+	--portico-beam: -92px;
+}
+
+.portico-frame:has(.portico--message .portico__notice) .portico-frame__lock {
+	--portico-turn-1: 0deg;
+	--portico-turn-2: 0deg;
+	--portico-turn-3: 0deg;
+	--portico-beam: -62px;
+}
+
+.portico-frame__ring {
+	--portico-turn: 0deg;
+
+	rotate: var(--portico-turn);
+}
+
+.portico-frame__ring--1 {
+	--portico-turn: var(--portico-turn-1);
+}
+
+.portico-frame__ring--2 {
+	--portico-turn: var(--portico-turn-2);
+}
+
+.portico-frame__ring--3 {
+	--portico-turn: var(--portico-turn-3);
+}
+
+.portico-frame__ticks {
+	stroke-width: 7;
+	opacity: 0.55;
+}
+
+.portico-frame__beam {
+	translate: var(--portico-beam);
+	stroke: var(--portico-frame-bg-accent);
+	stroke-width: 1.5;
+}
+
+.portico-frame__halo {
+	stroke-width: 9;
+	stroke-linecap: round;
+	opacity: calc(var(--portico-frame-glow) * 0.18);
+}
+
+.portico-frame__end {
+	fill: var(--portico-frame-bg-accent);
+}
+
+.portico-frame:has(.portico__error, [aria-invalid="true"]) .portico-frame__beam {
+	stroke: var(--portico-frame-error);
+}
+
+.portico-frame:has(.portico__error, [aria-invalid="true"]) .portico-frame__end {
+	fill: var(--portico-frame-error);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.portico-frame__ring {
+		animation: portico-turn 900ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+	}
+
+	@keyframes portico-turn {
+		from {
+			rotate: calc(var(--portico-turn) + 32deg);
+		}
+	}
+}
+
+/* Plugin screen. */
+.portico-frame .portico {
+	--portico-surface: var(--portico-frame-panel);
+	--portico-text: var(--portico-frame-text);
+	--portico-muted: var(--portico-frame-muted);
+	--portico-line: var(--portico-frame-control);
+	--portico-accent: var(--portico-frame-accent);
+	--portico-on-accent: var(--portico-frame-on-accent);
+	--portico-error: var(--portico-frame-error);
+	--portico-focus: var(--portico-frame-accent);
+	--portico-radius: var(--portico-frame-control-radius);
+	--portico-gap: 18px;
+	--portico-padding: 24px 20px;
+	--portico-font: var(--portico-frame-font);
+
+	max-inline-size: none;
+	border: 1px solid var(--portico-frame-hair);
+	border-radius: var(--portico-frame-radius);
+}
+
+.portico-frame .portico .portico__title {
+	font-size: 26px;
+	letter-spacing: -0.01em;
+	text-align: start;
+	text-wrap: balance;
+}
+
+.portico-frame .portico .portico__label {
+	font-family: var(--portico-frame-caption);
+	font-weight: 400;
+}
+
+.portico-frame .portico input.portico__input {
+	min-block-size: 48px;
+	background: var(--portico-frame-field);
+}
+
+.portico-frame .portico input.portico__input:focus-visible {
+	border-color: var(--portico-accent);
+	outline-offset: 1px;
+	box-shadow: 0 0 20px color-mix(in srgb, var(--portico-accent) calc(var(--portico-frame-glow) * 35%), transparent);
+}
+
+.portico-frame--line .portico input.portico__input {
+	padding-inline: 4px;
+	border-width: 0 0 2px;
+	border-radius: 0;
+	background: transparent;
+}
+
+.portico-frame .portico input.portico__input[autocomplete="one-time-code"] {
+	font-family: ui-monospace, "Cascadia Mono", "SF Mono", menlo, consolas, monospace;
+	font-size: 26px;
+	letter-spacing: 0.3em;
+	text-align: center;
+}
+
+.portico-frame .portico .portico__check input[type="checkbox"] {
+	position: relative;
+	inline-size: 20px;
+	min-inline-size: 20px;
+	block-size: 20px;
+	border: 1px solid var(--portico-line);
+	border-radius: 4px;
+	background: var(--portico-frame-field);
+	box-shadow: none;
+	appearance: none;
+}
+
+.portico-frame .portico .portico__check input[type="radio"] {
+	accent-color: var(--portico-accent);
+}
+
+.portico-frame .portico .portico__check input[type="checkbox"]:checked {
+	border-color: var(--portico-accent);
+	background: var(--portico-accent);
+}
+
+.portico-frame .portico .portico__check input[type="checkbox"]:checked::before {
+	position: absolute;
+	inset: 3px;
+	float: none;
+	inline-size: auto;
+	block-size: auto;
+	margin: 0;
+	background: var(--portico-on-accent);
+	clip-path: polygon(14% 47%, 0 61%, 39% 100%, 100% 22%, 86% 9%, 38% 71%);
+	content: "";
+}
+
+.portico-frame .portico .portico__button {
+	min-block-size: 48px;
+	box-shadow: 0 0 24px color-mix(in srgb, var(--portico-accent) calc(var(--portico-frame-glow) * 28%), transparent);
+}
+
+.portico-frame--outline .portico .portico__button {
+	border-color: currentcolor;
+	background: transparent;
+	color: var(--portico-accent);
+}
+
+.portico-frame .portico .portico__button.portico__button--plain {
+	box-shadow: none;
+}
+
+.portico-frame .portico .portico__button:active {
+	filter: brightness(0.8);
+}
+
+.portico-frame .portico .portico__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 24px;
+	padding-block-start: 16px;
+	border-block-start: 1px solid var(--portico-frame-hair);
+}
+
+.portico-frame .portico .portico__link {
+	text-decoration-thickness: 1px;
+	text-underline-offset: 4px;
+}
+
+.portico-frame .portico .portico__link:active {
+	text-decoration-thickness: 2px;
+}
+
+.portico-frame .portico :is(.portico__notice, .portico__error) {
+	padding: 12px 14px;
+	border: 1px solid var(--portico-accent);
+	border-radius: var(--portico-radius);
+	background: color-mix(in srgb, var(--portico-accent) 6%, transparent);
+}
+
+.portico-frame .portico .portico__error {
+	border-color: var(--portico-error);
+	background: color-mix(in srgb, var(--portico-error) 6%, transparent);
+}
+
+/* Spacious: a larger brand, the form in the center. */
+@container portico-frame (width >= 640px) {
+	.portico-frame__body {
+		align-content: safe center;
+	}
+
+	.portico-frame__brand {
+		padding-block: 40px 32px;
+	}
+
+	.portico-frame__lock {
+		scale: 1;
+	}
+
+	.portico-frame .portico {
+		--portico-padding: 32px;
+	}
+}
+
+/* Two sections, by the container width, not the screen width. */
+@container portico-frame (width >= 900px) {
+	.portico-frame--split .portico-frame__body {
+		grid-template-columns: minmax(0, 1.15fr) minmax(480px, 1fr);
+		align-content: stretch;
+	}
+
+	.portico-frame--split .portico-frame__brand {
+		grid-template-rows: 1fr auto auto;
+		justify-items: start;
+		padding: clamp(32px, 4cqi, 72px);
+		overflow: clip;
+		text-align: start;
+	}
+
+	.portico-frame--split .portico-frame__mark {
+		place-self: center;
+	}
+
+	.portico-frame--split .portico-frame__logo {
+		block-size: calc(var(--portico-frame-logo) * 1.4);
+	}
+
+	.portico-frame--split .portico-frame__name {
+		grid-row: 2;
+		padding: 0;
+		font-size: clamp(28px, 2.6cqi, 44px);
+		letter-spacing: -0.02em;
+	}
+
+	.portico-frame--split .portico-frame__text {
+		display: block;
+		grid-row: 3;
+		max-inline-size: 44ch;
+		margin-block-start: 10px;
+		background: var(--portico-frame-cover);
+		font-size: 17px;
+	}
+
+	.portico-frame--photo.portico-frame--split :is(.portico-frame__name, .portico-frame__text) {
+		padding: 4px 10px;
+	}
+
+	.portico-frame--split .portico-frame__form {
+		align-content: safe center;
+		padding: 32px;
+		border-inline-start: 1px solid var(--portico-frame-hair);
+		background: var(--portico-frame-panel);
+	}
+
+	.portico-frame--split .portico {
+		--portico-padding: 0;
+
+		border: 0;
+		border-radius: 0;
+	}
+
+	.portico-frame--split .portico-frame__note {
+		color: var(--portico-frame-muted);
+		text-align: start;
+	}
+
+	.portico-frame--split.portico-frame--form-first .portico-frame__body {
+		grid-template-columns: minmax(480px, 1fr) minmax(0, 1.15fr);
+	}
+
+	.portico-frame--split.portico-frame--form-first .portico-frame__form {
+		grid-row: 1;
+		grid-column: 1;
+		border-inline: 0 solid var(--portico-frame-hair);
+		border-inline-end-width: 1px;
+	}
+}
+
+@media (forced-colors: active) {
+	.portico-frame .portico .portico__check input[type="checkbox"]:checked::before {
+		background: CanvasText;
+		forced-color-adjust: none;
+	}
+}

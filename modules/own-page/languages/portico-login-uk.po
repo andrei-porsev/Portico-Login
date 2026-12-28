@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Own sign-in page"
+msgstr "Власна сторінка входу"
+
+msgid "A separate page for visitors: sign-in, registration and password reset. It never shows the staff address."
+msgstr "Окрема сторінка для відвідувачів: вхід, реєстрація та відновлення пароля. Адресу для співробітників вона не показує."
+
+msgid "Page address"
+msgstr "Адреса сторінки"
+
+msgid "Lowercase letters, digits and hyphens. Now: %s"
+msgstr "Малі латинські літери, цифри та дефіси. Зараз: %s"
+
+msgid "Use 3–60 lowercase letters, digits and hyphens."
+msgstr "Потрібно 3–60 малих латинських літер, цифр і дефісів."
+
+msgid "Turn on pretty permalinks first: Settings → Permalinks."
+msgstr "Спочатку ввімкніть зрозумілі адреси: «Налаштування» → «Постійні посилання»."
+
+msgid "This address is already used on the site."
+msgstr "Ця адреса на сайті вже зайнята."
+
+msgid "Back to %s"
+msgstr "На головну: %s"
+
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr "Перевірте пошту. Якщо адресу вказано правильно, ми надіслали лист із подальшими кроками."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Перевірте пошту. Якщо для цієї адреси є обліковий запис, ми надіслали посилання для нового пароля."
+
+msgid "Registration is closed."
+msgstr "Реєстрацію закрито."
+
+msgid "The password has been changed. Sign in with the new password."
+msgstr "Пароль змінено. Увійдіть із новим паролем."

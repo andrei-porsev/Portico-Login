@@ -1,0 +1,139 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Event log"
+msgstr "Журнал событий"
+
+msgid "Sign-ins, refusals, locks and changes of settings. Passwords and codes are never stored."
+msgstr "Входы, отказы, блокировки и смена настроек. Пароли и коды не сохраняются."
+
+msgid "Keep events, days"
+msgstr "Хранить события, дней"
+
+msgid "Signed in"
+msgstr "Вход"
+
+msgid "Sign-in refused"
+msgstr "Отказ во входе"
+
+msgid "Extra step failed"
+msgstr "Дополнительный шаг не пройден"
+
+msgid "Too many attempts, pause"
+msgstr "Много попыток, пауза"
+
+msgid "Signed in by another plugin"
+msgstr "Вход выполнен другим плагином"
+
+msgid "Sign-in by another plugin refused"
+msgstr "Отказ во входе через другой плагин"
+
+msgid "Account created"
+msgstr "Создана учётная запись"
+
+msgid "Password recovery requested"
+msgstr "Запрошено восстановление пароля"
+
+msgid "Password changed by link"
+msgstr "Пароль изменён по ссылке"
+
+msgid "Email was not sent"
+msgstr "Письмо не отправлено"
+
+msgid "Settings changed"
+msgstr "Изменены настройки"
+
+msgid "Wrong password"
+msgstr "Неверный пароль"
+
+msgid "No such account"
+msgstr "Нет такой учётной записи"
+
+msgid "Username instead of email"
+msgstr "Логин вместо email"
+
+msgid "Wrong application password"
+msgstr "Неверный пароль приложения"
+
+msgid "Extra step is required"
+msgstr "Нужен дополнительный шаг"
+
+msgid "By IP address"
+msgstr "По IP-адресу"
+
+msgid "By account"
+msgstr "По учётной записи"
+
+msgid "By account on a known device"
+msgstr "По учётной записи на знакомом устройстве"
+
+msgid "Reset to defaults"
+msgstr "Сброс к начальным"
+
+msgid "Second factor turned on"
+msgstr "Второй фактор включён"
+
+msgid "Second factor app replaced"
+msgstr "Приложение второго фактора заменено"
+
+msgid "Second factor turned off"
+msgstr "Второй фактор отключён"
+
+msgid "Second factor reset by administrator"
+msgstr "Второй фактор сброшен администратором"
+
+msgid "New backup codes created"
+msgstr "Созданы новые резервные коды"
+
+msgid "Backup code used"
+msgstr "Использован резервный код"
+
+msgid "Sign-in code sent by email"
+msgstr "Код для входа отправлен на почту"
+
+msgid "Second factor made optional for the user"
+msgstr "Второй фактор стал необязательным для пользователя"
+
+msgid "Second factor exception removed"
+msgstr "Исключение из второго фактора снято"
+
+msgid "Second factor"
+msgstr "Второй фактор"
+
+msgid "Sign-in events"
+msgstr "События входа"
+
+msgid "Sign-in events were not deleted: database error."
+msgstr "События входа не удалены: ошибка базы данных."
+
+msgid "Events"
+msgstr "События"
+
+msgid "Nothing has been recorded yet."
+msgstr "Записей пока нет."
+
+msgid "Time"
+msgstr "Время"
+
+msgid "Event"
+msgstr "Событие"
+
+msgid "Account"
+msgstr "Учётная запись"
+
+msgid "IP address"
+msgstr "IP-адрес"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Newer"
+msgstr "Новее"
+
+msgid "Older"
+msgstr "Старше"

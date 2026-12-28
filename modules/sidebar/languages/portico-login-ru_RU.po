@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Sidebar"
+msgstr "Боковая панель"
+
+msgid "Sign-in slides in from the edge of the screen. Works together with \"Sign-in buttons and links\"."
+msgstr "Вход выезжает от края экрана. Работает вместе с модулем «Кнопки и ссылки входа»."
+
+msgid "Side"
+msgstr "Сторона"
+
+msgid "Right"
+msgstr "Справа"
+
+msgid "Left"
+msgstr "Слева"

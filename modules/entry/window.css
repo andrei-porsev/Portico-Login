@@ -1,0 +1,207 @@
+/* Sign-in window: shared by the modal window and the sidebar. Neutral colors without the Design module. */
+
+.portico-window {
+	--portico-window-bg: var(--portico-frame-bg, #fff);
+	--portico-window-text: var(--portico-frame-bg-text, #1d2327);
+	--portico-window-line: var(--portico-frame-control, #8c8f94);
+	--portico-window-accent: var(--portico-frame-bg-accent, #135e96);
+
+	position: fixed;
+	box-sizing: border-box;
+	max-inline-size: none;
+	max-block-size: none;
+	padding: 0;
+	border: 0 solid var(--portico-window-line);
+	background: var(--portico-window-bg);
+	color: var(--portico-window-text);
+	font-size: 16px;
+	line-height: 1.5;
+	text-align: start;
+	opacity: 0;
+	overflow: clip;
+	transition:
+		opacity 200ms ease-out,
+		display 200ms allow-discrete,
+		overlay 200ms allow-discrete;
+}
+
+.portico-window[open] {
+	display: flex;
+	flex-direction: column;
+	opacity: 1;
+}
+
+.portico-window::backdrop {
+	background: rgb(6 14 24 / 60%);
+	opacity: 0;
+	transition:
+		opacity 200ms ease-out,
+		display 200ms allow-discrete,
+		overlay 200ms allow-discrete;
+}
+
+.portico-window[open]::backdrop {
+	opacity: 1;
+}
+
+@starting-style {
+	.portico-window[open],
+	.portico-window[open]::backdrop {
+		opacity: 0;
+	}
+}
+
+html:has(.portico-window[open]) {
+	/* Scrollbar space: the page under the window does not shift. */
+	padding-inline-end: var(--portico-window-gutter, 0);
+	overflow: hidden;
+}
+
+.portico-window__body {
+	display: grid;
+	flex: 1;
+	grid-template-columns: minmax(0, 1fr);
+	min-block-size: 0;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	scrollbar-width: thin;
+	scrollbar-color: var(--portico-window-line) transparent;
+}
+
+/* The screen stands directly on the window background: no card inside a card. */
+.portico-window .portico-window__body .portico {
+	--portico-padding: 8px 20px 12px;
+
+	max-inline-size: none;
+	border: 0;
+	background: transparent;
+}
+
+.portico-window:not(.portico-frame) .portico-window__body .portico {
+	--portico-padding: 24px;
+
+	align-content: start;
+}
+
+.portico-window:not(.portico-frame) .portico-window__body .portico__title {
+	padding-inline-end: 48px;
+}
+
+/* Fields and lines on the window background, not on the form's. */
+.portico-window .portico-frame .portico {
+	--portico-text: var(--portico-frame-bg-text);
+	--portico-muted: var(--portico-frame-bg-muted);
+	--portico-focus: var(--portico-frame-bg-accent);
+}
+
+.portico-window .portico-frame .portico :is(.portico__link, .portico__more summary, .portico__button--plain) {
+	color: var(--portico-frame-bg-accent);
+}
+
+/* Typed text lies on the field color. */
+.portico-window .portico-frame:not(.portico-frame--line) .portico input.portico__input {
+	color: var(--portico-frame-text);
+}
+
+.portico-window .portico-window__close {
+	position: absolute;
+	z-index: 1;
+	inset-block-start: 12px;
+	inset-inline-end: 12px;
+	display: grid;
+	place-items: center;
+	inline-size: 44px;
+	block-size: 44px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--portico-window-line);
+	border-radius: 8px;
+	background: var(--portico-window-bg);
+	color: inherit;
+	cursor: pointer;
+}
+
+.portico-window__close svg {
+	inline-size: 18px;
+	block-size: 18px;
+	fill: none;
+	stroke: currentcolor;
+	stroke-width: 2;
+}
+
+.portico-window .portico-window__status {
+	flex: none;
+	margin: 0;
+	padding: 12px 20px;
+	border-block-start: 1px solid var(--portico-window-line);
+}
+
+/* An empty line stays in the accessibility tree: otherwise a screen reader does not announce new text. */
+.portico-window .portico-window__status:empty {
+	padding: 0;
+	border: 0;
+}
+
+.portico-window__ask {
+	display: flex;
+	flex: none;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 16px 20px 20px;
+	border-block-start: 1px solid var(--portico-window-line);
+}
+
+.portico-window__ask[hidden] {
+	display: none;
+}
+
+.portico-window .portico-window__ask p {
+	flex: 1 0 100%;
+	margin: 0;
+}
+
+.portico-window .portico-window__ask button {
+	min-block-size: 44px;
+	margin: 0;
+	padding: 8px 16px;
+	border: 1px solid currentcolor;
+	border-radius: 6px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+
+.portico-window .portico-window__ask [data-window="stay"] {
+	background: var(--portico-window-text);
+	color: var(--portico-window-bg);
+	font-weight: 600;
+}
+
+.portico-window :is(.portico-window__close, .portico-window__ask button):focus-visible {
+	outline: 2px solid var(--portico-window-accent);
+	outline-offset: 2px;
+}
+
+.portico-window :is(.portico-window__close, .portico-window__ask button):active {
+	opacity: 0.8;
+}
+
+.portico-window [tabindex="-1"]:focus {
+	outline: none;
+}
+
+.portico-window [aria-disabled="true"] {
+	cursor: progress;
+	opacity: 0.7;
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.portico-window .portico-window__close:hover {
+		border-color: currentcolor;
+	}
+
+	.portico-window .portico-window__ask button:hover {
+		text-decoration: underline;
+	}
+}

@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "portico/entry",
+	"title": "Sign-in",
+	"category": "theme",
+	"icon": "lock",
+	"description": "A button that opens sign-in. Signed-in visitors see their account and sign-out.",
+	"keywords": [ "login", "account" ],
+	"textdomain": "portico-login",
+	"attributes": {
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"mode": {
+			"type": "string",
+			"default": ""
+		},
+		"look": {
+			"type": "string",
+			"enum": [ "button", "link" ],
+			"default": "button"
+		},
+		"signedIn": {
+			"type": "string",
+			"enum": [ "both", "account", "logout", "none" ],
+			"default": "both"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right" ],
+		"spacing": {
+			"margin": true
+		},
+		"typography": {
+			"fontSize": true,
+			"textAlign": true
+		}
+	},
+	"editorScript": "portico-entry-editor"
+}

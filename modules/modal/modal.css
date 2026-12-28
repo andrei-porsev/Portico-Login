@@ -1,0 +1,40 @@
+/* Modal window: height by content, a long screen scrolls inside. */
+
+.portico-window--modal {
+	inset: 0;
+	inline-size: min(480px, 100% - 16px);
+	block-size: fit-content;
+	max-block-size: calc(100% - 16px);
+	margin: auto;
+	border-width: 1px;
+	border-radius: 16px;
+	box-shadow: 0 24px 80px rgb(0 0 0 / 35%);
+}
+
+/* At the top edge on a phone: the keyboard does not cover the fields. */
+@media (width < 480px) {
+	.portico-window--modal {
+		margin-block: 8px auto;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.portico-window--modal {
+		translate: 0 8px;
+		transition:
+			opacity 200ms ease-out,
+			translate 200ms ease-out,
+			display 200ms allow-discrete,
+			overlay 200ms allow-discrete;
+	}
+
+	.portico-window--modal[open] {
+		translate: 0 0;
+	}
+
+	@starting-style {
+		.portico-window--modal[open] {
+			translate: 0 8px;
+		}
+	}
+}

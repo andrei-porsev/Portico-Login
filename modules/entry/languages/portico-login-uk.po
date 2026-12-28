@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Sign-in buttons and links"
+msgstr "Кнопки й посилання входу"
+
+msgid "The \"Sign-in\" block, the [portico] shortcode and the portico-open CSS class. Without JavaScript they lead to the sign-in page."
+msgstr "Блок «Вхід», шорткод [portico] і CSS-клас portico-open. Без JavaScript ведуть на сторінку входу."
+
+msgid "Open sign-in as"
+msgstr "Як відкривати вхід"
+
+msgid "A block or a shortcode can choose its own. If the chosen module below is switched off, the page opens."
+msgstr "Блок і шорткод можуть задати свій варіант. Якщо вибраний модуль нижче вимкнено, відкриється сторінка."
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid "Modal window"
+msgstr "Модальне вікно"
+
+msgid "Sidebar"
+msgstr "Бічна панель"
+
+msgid "Ordinary links too"
+msgstr "Звичайні посилання теж"
+
+msgid "Links to the public sign-in page in menus and content open the same way."
+msgstr "Посилання на публічну сторінку входу в меню й тексті відкриваються так само."
+
+msgid "There is no public sign-in page. Switch on \"Own sign-in page\": without it the buttons do not work for visitors without JavaScript."
+msgstr "Публічної сторінки входу немає. Увімкніть модуль «Власна сторінка входу»: без нього кнопки не працюють у відвідувачів без JavaScript."
+
+msgid "The chosen way to open sign-in is switched off, so the buttons lead to the page."
+msgstr "Вибраний спосіб відкривати вхід вимкнено, тому кнопки ведуть на сторінку."
+
+msgid "My account"
+msgstr "Мій кабінет"
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "Sign in"
+msgstr "Увійти"
+
+msgid "Sign-in"
+msgstr "Вхід"
+
+msgid "A button that opens sign-in. Signed-in visitors see their account and sign-out."
+msgstr "Кнопка, яка відкриває вхід. Ті, хто увійшов, бачать кабінет і вихід."
+
+msgid "As in the plugin settings"
+msgstr "Як у налаштуваннях плагіна"
+
+msgid "Look"
+msgstr "Вигляд"
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "Link"
+msgstr "Посилання"
+
+msgid "Signed-in visitors see"
+msgstr "Ті, хто увійшов, бачать"
+
+msgid "Account and sign-out"
+msgstr "Кабінет і вихід"
+
+msgid "Sign-out"
+msgstr "Вихід"
+
+msgid "Nothing"
+msgstr "Нічого"
+
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr "Перевірте пошту. Якщо адресу вказано правильно, ми надіслали лист із подальшими кроками."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Перевірте пошту. Якщо для цієї адреси є обліковий запис, ми надіслали посилання для нового пароля."
+
+msgid "Registration is closed."
+msgstr "Реєстрацію закрито."
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Checking…"
+msgstr "Перевіряємо…"
+
+msgid "No connection to the site. Check the internet and try again."
+msgstr "Немає зв’язку із сайтом. Перевірте інтернет і спробуйте ще раз."
+
+msgid "You have not finished signing in. You can come back to this step within 10 minutes after entering the password."
+msgstr "Вхід не завершено. Повернутися до цього кроку можна протягом 10 хвилин після введення пароля."
+
+msgid "Continue signing in"
+msgstr "Продовжити вхід"

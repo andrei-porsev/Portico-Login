@@ -1,0 +1,1659 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: portico-login\n"
+
+#: admin/admin.php:22
+msgid "Overview"
+msgstr ""
+
+#: admin/admin.php:23
+#: includes/screens.php:23
+#: modules/design/form.php:44
+#: modules/entry/functions.php:190
+#: modules/entry/functions.php:266
+msgid "Sign-in"
+msgstr ""
+
+#: admin/admin.php:24
+msgid "Protection"
+msgstr ""
+
+#: admin/admin.php:25
+msgid "Two-factor"
+msgstr ""
+
+#: admin/admin.php:26
+msgid "Passwords"
+msgstr ""
+
+#: admin/admin.php:27
+msgid "Display"
+msgstr ""
+
+#: admin/admin.php:28
+msgid "Design"
+msgstr ""
+
+#: admin/admin.php:29
+msgid "Integrations"
+msgstr ""
+
+#: admin/admin.php:30
+msgid "Log"
+msgstr ""
+
+#: admin/admin.php:76
+#: admin/page.php:20
+msgid "Sign-in and protection"
+msgstr ""
+
+#: admin/admin.php:77
+msgid "Secure sign-in"
+msgstr ""
+
+#: admin/admin.php:147
+msgid "Settings"
+msgstr ""
+
+#: admin/admin.php:158
+#: modules/design/admin.php:60
+#: modules/design/admin.php:245
+#: modules/design/admin.php:268
+#: modules/two-factor/admin.php:155
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: admin/admin.php:164
+msgid "Unknown section."
+msgstr ""
+
+#: admin/fields.php:26
+msgid "On"
+msgstr ""
+
+#: admin/fields.php:27
+msgid "Off"
+msgstr ""
+
+#: admin/overview.php:15
+msgid "Modules"
+msgstr ""
+
+#. translators: 1: number of running modules, 2: number of installed modules.
+#: admin/overview.php:19
+#, php-format
+msgid "Running: %1$d of %2$d"
+msgstr ""
+
+#: admin/overview.php:25
+msgid "No modules are installed. The plugin does not change sign-in or protect the site yet."
+msgstr ""
+
+#: admin/overview.php:37
+msgid "Running"
+msgstr ""
+
+#: admin/overview.php:37
+msgid "Not running"
+msgstr ""
+
+#: admin/overview.php:49
+msgid "If you cannot sign in"
+msgstr ""
+
+#: admin/overview.php:52
+msgid "Stop the plugin: add this line to wp-config.php"
+msgstr ""
+
+#: admin/overview.php:56
+msgid "See the state of modules in WP-CLI"
+msgstr ""
+
+#: admin/overview.php:60
+msgid "Turn off one module in WP-CLI"
+msgstr ""
+
+#: admin/overview.php:64
+msgid "Show the sign-in address or return the standard one in WP-CLI"
+msgstr ""
+
+#: admin/overview.php:68
+msgid "Remove locks after wrong attempts in WP-CLI"
+msgstr ""
+
+#: admin/overview.php:72
+msgid "Reset all settings to defaults in WP-CLI"
+msgstr ""
+
+#: admin/page.php:22
+msgid "Plugin stopped"
+msgstr ""
+
+#: admin/page.php:22
+msgid "Plugin running"
+msgstr ""
+
+#: admin/page.php:26
+msgid "Plugin sections"
+msgstr ""
+
+#. translators: %s: name of the constant in wp-config.php.
+#: admin/page.php:39
+#, php-format
+msgid "The plugin is stopped by the %s constant in wp-config.php. No module is running; settings can still be changed."
+msgstr ""
+
+#. translators: %s: names of modules.
+#: admin/page.php:48
+#, php-format
+msgid "New sign-ins are closed: these modules are on but do not work: %s. Restore their files or turn them off."
+msgstr ""
+
+#: admin/section.php:14
+msgid "This version of the plugin has nothing to set up here yet."
+msgstr ""
+
+#: admin/section.php:21
+msgid "These modules were not saved and keep their previous settings:"
+msgstr ""
+
+#: admin/section.php:40
+msgid "Settings saved."
+msgstr ""
+
+#: admin/section.php:54
+msgid "Save settings"
+msgstr ""
+
+#: includes/gate.php:172
+msgid "This account needs one more verification step. Sign in on the website."
+msgstr ""
+
+#: includes/gate.php:356
+#: modules/design/admin.php:110
+msgid "Wrong email or password."
+msgstr ""
+
+#: includes/gate.php:365
+msgid "Sign-in is temporarily unavailable. Please contact the site administrator."
+msgstr ""
+
+#: includes/handler.php:40
+#: modules/two-factor/manage.php:34
+msgid "The form has expired. Please try again."
+msgstr ""
+
+#: includes/handler.php:105
+msgid "Enter your email."
+msgstr ""
+
+#: includes/handler.php:108
+msgid "Enter your password."
+msgstr ""
+
+#: includes/handler.php:163
+msgid "The code is not correct."
+msgstr ""
+
+#: includes/handler.php:188
+msgid "The sign-in has expired. Enter your email and password again."
+msgstr ""
+
+#: includes/handler.php:272
+#: includes/login-page.php:98
+#: modules/entry/window.php:105
+#: modules/own-page/load.php:116
+#: modules/woocommerce/account.php:129
+msgid "Registration is closed."
+msgstr ""
+
+#. translators: %s: site address.
+#: includes/handler.php:305
+#, php-format
+msgid "Someone tried to create an account with this email on %s."
+msgstr ""
+
+#: includes/handler.php:306
+msgid "You already have an account. If you do not remember the password, request a new one on the sign-in page."
+msgstr ""
+
+#: includes/handler.php:307
+msgid "If it was not you, ignore this email."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/handler.php:310
+#, php-format
+msgid "[%s] You already have an account"
+msgstr ""
+
+#: includes/handler.php:382
+msgid "Enter a new password."
+msgstr ""
+
+#: includes/handler.php:384
+msgid "The passwords do not match."
+msgstr ""
+
+#: includes/handler.php:451
+msgid "This link is not valid or has expired. Request a new one."
+msgstr ""
+
+#: includes/handler.php:474
+#: includes/settings.php:133
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/login-page.php:135
+#: modules/entry/window.php:83
+#: modules/own-page/load.php:149
+#: modules/woocommerce/account.php:175
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr ""
+
+#: includes/login-page.php:136
+#: modules/design/admin.php:114
+#: modules/entry/window.php:84
+#: modules/own-page/load.php:150
+#: modules/woocommerce/account.php:176
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr ""
+
+#: includes/login-page.php:141
+#: modules/own-page/load.php:155
+msgid "The password has been changed. Sign in with the new password."
+msgstr ""
+
+#: includes/login-page.php:161
+msgid "You have signed in."
+msgstr ""
+
+#: includes/login-page.php:177
+msgid "Your session has expired. Sign in to continue where you left off."
+msgstr ""
+
+#: includes/login-page.php:181
+msgid "You are signed out."
+msgstr ""
+
+#: includes/screens.php:18
+#: includes/screens.php:217
+#: modules/entry/functions.php:101
+#: modules/entry/functions.php:267
+#: modules/woocommerce/templates/checkout.php:22
+#: templates/login.php:41
+msgid "Sign in"
+msgstr ""
+
+#: includes/screens.php:19
+msgid "Confirm it is you"
+msgstr ""
+
+#: includes/screens.php:20
+#: includes/screens.php:218
+#: templates/register.php:26
+msgid "Create an account"
+msgstr ""
+
+#: includes/screens.php:21
+msgid "Reset password"
+msgstr ""
+
+#: includes/screens.php:22
+#: modules/design/form.php:49
+#: templates/reset.php:17
+msgid "New password"
+msgstr ""
+
+#: includes/screens.php:219
+msgid "Forgot your password?"
+msgstr ""
+
+#: includes/settings.php:113
+msgid "The value is missing."
+msgstr ""
+
+#. translators: 1: smallest allowed number, 2: largest allowed number.
+#: includes/settings.php:121
+#, php-format
+msgid "Enter a whole number from %1$d to %2$d."
+msgstr ""
+
+#: includes/settings.php:127
+msgid "Choose one of the listed options."
+msgstr ""
+
+#: includes/settings.php:141
+msgid "Enter a full address that starts with https://"
+msgstr ""
+
+#: includes/settings.php:147
+msgid "Enter a color such as #00e5ff."
+msgstr ""
+
+#: modules/app-passwords/module.php:16
+msgid "Close application passwords"
+msgstr ""
+
+#: modules/app-passwords/module.php:17
+msgid "Separate passwords for other programs. They work without the two-factor step. Turn off only if a program connects to the site this way."
+msgstr ""
+
+#: modules/design/admin.php:47
+#: modules/design/form.php:250
+msgid "Choose image"
+msgstr ""
+
+#: modules/design/admin.php:48
+msgid "The preview did not load. Reload the page and try again."
+msgstr ""
+
+#. translators: %s: contrast ratio, for example 7.2.
+#: modules/design/admin.php:73
+#, php-format
+msgid "Button contrast %s : 1, easy to read."
+msgstr ""
+
+#. translators: %s: color, for example #d6007b.
+#: modules/design/admin.php:76
+#, php-format
+msgid "The chosen color was hard to read, %s is used instead."
+msgstr ""
+
+#: modules/design/admin.php:111
+msgid "Enter the password again."
+msgstr ""
+
+#: modules/design/admin.php:182
+msgid "Code"
+msgstr ""
+
+#: modules/design/admin.php:206
+msgid "Move to another site"
+msgstr ""
+
+#: modules/design/admin.php:207
+msgid "The file holds only the look: colors, texts, layout. It has no secrets and no sign-in address. Images stay on this site, choose them again on the new one."
+msgstr ""
+
+#: modules/design/admin.php:215
+msgid "Download the saved look"
+msgstr ""
+
+#: modules/design/admin.php:221
+msgid "File with a look"
+msgstr ""
+
+#: modules/design/admin.php:223
+msgid "The look from the file replaces the saved one at once."
+msgstr ""
+
+#: modules/design/admin.php:225
+msgid "Upload the look"
+msgstr ""
+
+#: modules/design/admin.php:283
+msgid "The look from the file is applied."
+msgstr ""
+
+#: modules/design/admin.php:297
+msgid "This is not a file with a look saved by this plugin."
+msgstr ""
+
+#: modules/design/form.php:27
+#: modules/design/look.php:133
+msgid "Logo"
+msgstr ""
+
+#: modules/design/form.php:28
+#: modules/design/look.php:143
+msgid "Background"
+msgstr ""
+
+#: modules/design/form.php:29
+msgid "Layout"
+msgstr ""
+
+#: modules/design/form.php:30
+msgid "Colors"
+msgstr ""
+
+#: modules/design/form.php:31
+msgid "Texts"
+msgstr ""
+
+#: modules/design/form.php:32
+msgid "Fields and button"
+msgstr ""
+
+#: modules/design/form.php:33
+#: modules/design/look.php:221
+msgid "Font"
+msgstr ""
+
+#: modules/design/form.php:45
+msgid "Sign-in with an error"
+msgstr ""
+
+#: modules/design/form.php:46
+msgid "Second step"
+msgstr ""
+
+#: modules/design/form.php:47
+msgid "Registration"
+msgstr ""
+
+#: modules/design/form.php:48
+msgid "Password reset"
+msgstr ""
+
+#: modules/design/form.php:50
+msgid "Message"
+msgstr ""
+
+#: modules/design/form.php:76
+msgid "Switch the module on and save to set up the look."
+msgstr ""
+
+#: modules/design/form.php:115
+msgid "Screen"
+msgstr ""
+
+#: modules/design/form.php:124
+msgid "Shown as"
+msgstr ""
+
+#: modules/design/form.php:126
+#: modules/entry/functions.php:244
+#: modules/entry/module.php:33
+msgid "Page"
+msgstr ""
+
+#: modules/design/form.php:133
+msgid "Preview width"
+msgstr ""
+
+#: modules/design/form.php:134
+msgid "Computer"
+msgstr ""
+
+#: modules/design/form.php:135
+msgid "Phone"
+msgstr ""
+
+#: modules/design/form.php:140
+msgid "Preview of the sign-in screen"
+msgstr ""
+
+#: modules/design/form.php:143
+msgid "The preview shows changes that are not saved yet. Nobody signs in here."
+msgstr ""
+
+#: modules/design/form.php:144
+msgid "Undo unsaved changes"
+msgstr ""
+
+#. translators: %s: name of the color setting.
+#: modules/design/form.php:238
+#, php-format
+msgid "%s: palette"
+msgstr ""
+
+#: modules/design/form.php:251
+msgid "Remove image"
+msgstr ""
+
+#: modules/design/look.php:125
+#: modules/design/module.php:34
+msgid "Ready-made set"
+msgstr ""
+
+#: modules/design/look.php:127
+msgid "Dark"
+msgstr ""
+
+#: modules/design/look.php:128
+msgid "Light"
+msgstr ""
+
+#: modules/design/look.php:129
+msgid "Site colors"
+msgstr ""
+
+#: modules/design/look.php:135
+msgid "Site logo or icon"
+msgstr ""
+
+#: modules/design/look.php:136
+msgid "Another image"
+msgstr ""
+
+#: modules/design/look.php:137
+msgid "No logo"
+msgstr ""
+
+#: modules/design/look.php:140
+msgid "Logo image"
+msgstr ""
+
+#: modules/design/look.php:141
+msgid "Logo height, px"
+msgstr ""
+
+#: modules/design/look.php:145
+msgid "Color"
+msgstr ""
+
+#: modules/design/look.php:146
+msgid "Gradient"
+msgstr ""
+
+#: modules/design/look.php:147
+msgid "Image"
+msgstr ""
+
+#: modules/design/look.php:151
+msgid "Second gradient color"
+msgstr ""
+
+#: modules/design/look.php:152
+msgid "The first one is the background color."
+msgstr ""
+
+#: modules/design/look.php:154
+msgid "Gradient angle, degrees"
+msgstr ""
+
+#: modules/design/look.php:155
+msgid "Background image"
+msgstr ""
+
+#: modules/design/look.php:157
+msgid "Image veil, %"
+msgstr ""
+
+#: modules/design/look.php:158
+msgid "How much of the background color covers the image."
+msgstr ""
+
+#: modules/design/look.php:160
+msgid "Lock rings around the logo"
+msgstr ""
+
+#: modules/design/look.php:162
+msgid "Sections"
+msgstr ""
+
+#: modules/design/look.php:164
+msgid "Two sections"
+msgstr ""
+
+#: modules/design/look.php:165
+msgid "One column"
+msgstr ""
+
+#: modules/design/look.php:169
+msgid "Order"
+msgstr ""
+
+#: modules/design/look.php:170
+msgid "On a phone the logo is always above the form."
+msgstr ""
+
+#: modules/design/look.php:172
+msgid "Logo first, then the form"
+msgstr ""
+
+#: modules/design/look.php:173
+msgid "Form first, then the logo"
+msgstr ""
+
+#: modules/design/look.php:177
+msgid "Color scheme"
+msgstr ""
+
+#: modules/design/look.php:178
+msgid "By device: visitors with the other theme get the opposite set with your accent color."
+msgstr ""
+
+#: modules/design/look.php:180
+msgid "Same for everyone"
+msgstr ""
+
+#: modules/design/look.php:181
+msgid "As on the visitor’s device"
+msgstr ""
+
+#: modules/design/look.php:184
+msgid "Background color"
+msgstr ""
+
+#: modules/design/look.php:185
+msgid "Form color"
+msgstr ""
+
+#: modules/design/look.php:186
+msgid "Text color"
+msgstr ""
+
+#: modules/design/look.php:188
+msgid "Button and link color"
+msgstr ""
+
+#: modules/design/look.php:189
+msgid "Empty colors come from the set. A color that is hard to read is made darker or lighter."
+msgstr ""
+
+#: modules/design/look.php:191
+msgid "Show the name and description"
+msgstr ""
+
+#: modules/design/look.php:193
+msgid "Name"
+msgstr ""
+
+#: modules/design/look.php:194
+msgid "Empty — the site title."
+msgstr ""
+
+#: modules/design/look.php:197
+msgid "Description"
+msgstr ""
+
+#: modules/design/look.php:198
+msgid "Shown when there is room for two sections. Empty — the site tagline."
+msgstr ""
+
+#: modules/design/look.php:201
+msgid "Text under the form"
+msgstr ""
+
+#: modules/design/look.php:202
+msgid "For example, how to contact support."
+msgstr ""
+
+#: modules/design/look.php:205
+msgid "Fields"
+msgstr ""
+
+#: modules/design/look.php:207
+msgid "Frame"
+msgstr ""
+
+#: modules/design/look.php:208
+msgid "Line below"
+msgstr ""
+
+#: modules/design/look.php:212
+#: modules/entry/functions.php:273
+msgid "Button"
+msgstr ""
+
+#: modules/design/look.php:214
+msgid "Filled"
+msgstr ""
+
+#: modules/design/look.php:215
+msgid "Outline"
+msgstr ""
+
+#: modules/design/look.php:218
+msgid "Corner radius of fields and the button, px"
+msgstr ""
+
+#: modules/design/look.php:219
+msgid "Corner radius of the form, px"
+msgstr ""
+
+#: modules/design/look.php:222
+msgid "Fonts of the device or the theme; nothing is loaded from other services."
+msgstr ""
+
+#: modules/design/look.php:224
+msgid "From the set"
+msgstr ""
+
+#: modules/design/look.php:225
+msgid "System"
+msgstr ""
+
+#: modules/design/look.php:226
+msgid "Serif"
+msgstr ""
+
+#: modules/design/look.php:227
+msgid "Monospace"
+msgstr ""
+
+#: modules/design/look.php:228
+msgid "Site font"
+msgstr ""
+
+#: modules/design/look.php:253
+msgid "Choose an image from the media library."
+msgstr ""
+
+#: modules/design/module.php:31
+msgid "Look of the sign-in screens"
+msgstr ""
+
+#: modules/design/module.php:32
+msgid "One look for every page with the plugin forms. Switch it off to return to the plain one."
+msgstr ""
+
+#: modules/email-only/module.php:16
+msgid "Sign in with email only"
+msgstr ""
+
+#: modules/email-only/module.php:17
+msgid "A username is not accepted in any form, REST or XML-RPC."
+msgstr ""
+
+#: modules/entry/admin.php:24
+msgid "There is no public sign-in page. Switch on \"Own sign-in page\": without it the buttons do not work for visitors without JavaScript."
+msgstr ""
+
+#: modules/entry/admin.php:27
+msgid "The chosen way to open sign-in is switched off, so the buttons lead to the page."
+msgstr ""
+
+#: modules/entry/functions.php:75
+#: modules/entry/functions.php:288
+msgid "My account"
+msgstr ""
+
+#: modules/entry/functions.php:76
+msgid "Sign out"
+msgstr ""
+
+#: modules/entry/functions.php:191
+msgid "A button that opens sign-in. Signed-in visitors see their account and sign-out."
+msgstr ""
+
+#: modules/entry/functions.php:245
+#: modules/entry/module.php:34
+#: modules/modal/module.php:15
+msgid "Modal window"
+msgstr ""
+
+#: modules/entry/functions.php:246
+#: modules/entry/module.php:35
+#: modules/sidebar/module.php:22
+msgid "Sidebar"
+msgstr ""
+
+#: modules/entry/functions.php:251
+msgid "As in the plugin settings"
+msgstr ""
+
+#: modules/entry/functions.php:268
+#: modules/entry/module.php:30
+msgid "Open sign-in as"
+msgstr ""
+
+#: modules/entry/functions.php:269
+msgid "Look"
+msgstr ""
+
+#: modules/entry/functions.php:277
+msgid "Link"
+msgstr ""
+
+#: modules/entry/functions.php:280
+msgid "Signed-in visitors see"
+msgstr ""
+
+#: modules/entry/functions.php:284
+msgid "Account and sign-out"
+msgstr ""
+
+#: modules/entry/functions.php:292
+msgid "Sign-out"
+msgstr ""
+
+#: modules/entry/functions.php:296
+msgid "Nothing"
+msgstr ""
+
+#: modules/entry/module.php:26
+msgid "Sign-in buttons and links"
+msgstr ""
+
+#: modules/entry/module.php:27
+msgid "The \"Sign-in\" block, the [portico] shortcode and the portico-open CSS class. Without JavaScript they lead to the sign-in page."
+msgstr ""
+
+#: modules/entry/module.php:31
+msgid "A block or a shortcode can choose its own. If the chosen module below is switched off, the page opens."
+msgstr ""
+
+#: modules/entry/module.php:39
+msgid "Ordinary links too"
+msgstr ""
+
+#: modules/entry/module.php:40
+msgid "Links to the public sign-in page in menus and content open the same way."
+msgstr ""
+
+#: modules/entry/window.php:173
+#: modules/entry/window.php:196
+msgid "Close"
+msgstr ""
+
+#: modules/entry/window.php:192
+msgid "Checking…"
+msgstr ""
+
+#: modules/entry/window.php:192
+msgid "No connection to the site. Check the internet and try again."
+msgstr ""
+
+#: modules/entry/window.php:194
+msgid "You have not finished signing in. You can come back to this step within 10 minutes after entering the password."
+msgstr ""
+
+#: modules/entry/window.php:195
+msgid "Continue signing in"
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: modules/limits/load.php:51
+#, php-format
+msgid "Too many attempts. Try again in %d min."
+msgstr ""
+
+#. translators: %s: what was entered.
+#: modules/limits/module.php:47
+#, php-format
+msgid "Not an IP address or network: %s"
+msgstr ""
+
+#: modules/limits/module.php:60
+msgid "Limit attempts"
+msgstr ""
+
+#: modules/limits/module.php:61
+msgid "After several wrong attempts the next one has to wait: one minute, then two, four and so on. Sign-in, password recovery, registration, REST and XML-RPC are counted. A device that has already signed in has its own counter, so a stranger cannot lock the owner out."
+msgstr ""
+
+#: modules/limits/module.php:63
+msgid "Attempts from one IP address"
+msgstr ""
+
+#: modules/limits/module.php:65
+msgid "Attempts for one account"
+msgstr ""
+
+#: modules/limits/module.php:66
+msgid "From all addresses together. The pause for an account is never longer than 15 minutes."
+msgstr ""
+
+#: modules/limits/module.php:68
+msgid "Longest pause, minutes"
+msgstr ""
+
+#: modules/limits/module.php:70
+msgid "Trusted proxies"
+msgstr ""
+
+#: modules/limits/module.php:71
+msgid "Leave empty if visitors connect to the server directly. Otherwise list the proxy addresses or networks, one per line: 10.0.0.1 or 10.0.0.0/8. The visitor address is taken from the header only for them."
+msgstr ""
+
+#: modules/limits/module.php:73
+msgid "Header with the visitor address"
+msgstr ""
+
+#: modules/log/admin.php:45
+msgid "Events"
+msgstr ""
+
+#: modules/log/admin.php:47
+msgid "Nothing has been recorded yet."
+msgstr ""
+
+#: modules/log/admin.php:53
+#: modules/log/data.php:113
+msgid "Time"
+msgstr ""
+
+#: modules/log/admin.php:54
+#: modules/log/data.php:114
+msgid "Event"
+msgstr ""
+
+#: modules/log/admin.php:55
+#: modules/log/data.php:115
+msgid "Account"
+msgstr ""
+
+#: modules/log/admin.php:56
+#: modules/log/data.php:116
+msgid "IP address"
+msgstr ""
+
+#: modules/log/admin.php:57
+#: modules/log/data.php:117
+msgid "Details"
+msgstr ""
+
+#: modules/log/admin.php:77
+msgid "Newer"
+msgstr ""
+
+#: modules/log/admin.php:80
+msgid "Older"
+msgstr ""
+
+#: modules/log/data.php:62
+#: modules/log/data.php:77
+#: modules/log/data.php:121
+msgid "Sign-in events"
+msgstr ""
+
+#: modules/log/data.php:158
+msgid "Sign-in events were not deleted: database error."
+msgstr ""
+
+#: modules/log/data.php:171
+msgid "Signed in"
+msgstr ""
+
+#: modules/log/data.php:172
+msgid "Sign-in refused"
+msgstr ""
+
+#: modules/log/data.php:173
+msgid "Extra step failed"
+msgstr ""
+
+#: modules/log/data.php:174
+msgid "Too many attempts, pause"
+msgstr ""
+
+#: modules/log/data.php:175
+msgid "Signed in by another plugin"
+msgstr ""
+
+#: modules/log/data.php:176
+msgid "Sign-in by another plugin refused"
+msgstr ""
+
+#: modules/log/data.php:177
+msgid "Account created"
+msgstr ""
+
+#: modules/log/data.php:178
+msgid "Password recovery requested"
+msgstr ""
+
+#: modules/log/data.php:179
+msgid "Password changed by link"
+msgstr ""
+
+#: modules/log/data.php:180
+#: modules/log/data.php:212
+msgid "Email was not sent"
+msgstr ""
+
+#: modules/log/data.php:181
+msgid "Settings changed"
+msgstr ""
+
+#: modules/log/data.php:182
+msgid "Second factor turned on"
+msgstr ""
+
+#: modules/log/data.php:183
+msgid "Second factor app replaced"
+msgstr ""
+
+#: modules/log/data.php:184
+msgid "Second factor turned off"
+msgstr ""
+
+#: modules/log/data.php:185
+msgid "Second factor reset by administrator"
+msgstr ""
+
+#: modules/log/data.php:186
+msgid "New backup codes created"
+msgstr ""
+
+#: modules/log/data.php:187
+msgid "Backup code used"
+msgstr ""
+
+#: modules/log/data.php:188
+msgid "Sign-in code sent by email"
+msgstr ""
+
+#: modules/log/data.php:189
+msgid "Second factor made optional for the user"
+msgstr ""
+
+#: modules/log/data.php:190
+msgid "Second factor exception removed"
+msgstr ""
+
+#: modules/log/data.php:204
+msgid "Wrong password"
+msgstr ""
+
+#: modules/log/data.php:205
+#: modules/log/data.php:206
+#: modules/log/data.php:207
+msgid "No such account"
+msgstr ""
+
+#: modules/log/data.php:208
+msgid "Username instead of email"
+msgstr ""
+
+#: modules/log/data.php:209
+msgid "Wrong application password"
+msgstr ""
+
+#: modules/log/data.php:210
+msgid "Extra step is required"
+msgstr ""
+
+#: modules/log/data.php:211
+msgid "Second factor"
+msgstr ""
+
+#: modules/log/data.php:213
+msgid "By IP address"
+msgstr ""
+
+#: modules/log/data.php:214
+msgid "By account"
+msgstr ""
+
+#: modules/log/data.php:215
+msgid "By account on a known device"
+msgstr ""
+
+#: modules/log/data.php:216
+msgid "Reset to defaults"
+msgstr ""
+
+#: modules/log/module.php:23
+msgid "Event log"
+msgstr ""
+
+#: modules/log/module.php:24
+msgid "Sign-ins, refusals, locks and changes of settings. Passwords and codes are never stored."
+msgstr ""
+
+#: modules/log/module.php:26
+msgid "Keep events, days"
+msgstr ""
+
+#: modules/login-url/admin.php:24
+msgid "The sign-in page is here, save this address:"
+msgstr ""
+
+#: modules/login-url/functions.php:33
+msgid "Use 5–60 lowercase letters, digits and hyphens."
+msgstr ""
+
+#: modules/login-url/functions.php:36
+#: modules/own-page/functions.php:34
+msgid "Turn on pretty permalinks first: Settings → Permalinks."
+msgstr ""
+
+#: modules/login-url/functions.php:48
+msgid "This address is already used or too easy to guess."
+msgstr ""
+
+#: modules/login-url/functions.php:65
+msgid "Enter the address."
+msgstr ""
+
+#: modules/login-url/functions.php:72
+msgid "This address leads back to the sign-in page. Choose another one."
+msgstr ""
+
+#: modules/login-url/module.php:34
+msgid "Own sign-in address"
+msgstr ""
+
+#: modules/login-url/module.php:35
+msgid "The sign-in page opens only at your address. The standard addresses (wp-login.php, wp-admin for guests, /login, /admin) lead elsewhere."
+msgstr ""
+
+#: modules/login-url/module.php:38
+msgid "Sign-in address"
+msgstr ""
+
+#: modules/login-url/module.php:39
+msgid "The part after the site address: 5–60 lowercase letters, digits and hyphens. Empty — the standard address stays. Save the new address before you sign out."
+msgstr ""
+
+#: modules/login-url/module.php:42
+msgid "Where the standard addresses lead"
+msgstr ""
+
+#: modules/login-url/module.php:43
+msgid "If the site has no public sign-in page, that option leads to the home page."
+msgstr ""
+
+#: modules/login-url/module.php:45
+msgid "\"Page not found\""
+msgstr ""
+
+#: modules/login-url/module.php:46
+msgid "Home page"
+msgstr ""
+
+#: modules/login-url/module.php:47
+msgid "Public sign-in page"
+msgstr ""
+
+#: modules/login-url/module.php:48
+msgid "Address below"
+msgstr ""
+
+#: modules/login-url/module.php:51
+msgid "Address to lead to"
+msgstr ""
+
+#: modules/modal/module.php:16
+msgid "Sign-in opens over the page, in the middle. Works together with \"Sign-in buttons and links\"."
+msgstr ""
+
+#: modules/own-page/functions.php:31
+msgid "Use 3–60 lowercase letters, digits and hyphens."
+msgstr ""
+
+#: modules/own-page/functions.php:44
+msgid "This address is already used on the site."
+msgstr ""
+
+#. translators: %s: site title.
+#: modules/own-page/load.php:216
+#, php-format
+msgid "Back to %s"
+msgstr ""
+
+#: modules/own-page/module.php:24
+msgid "Own sign-in page"
+msgstr ""
+
+#: modules/own-page/module.php:25
+msgid "A separate page for visitors: sign-in, registration and password reset. It never shows the staff address."
+msgstr ""
+
+#: modules/own-page/module.php:28
+msgid "Page address"
+msgstr ""
+
+#. translators: %s: full address of the page.
+#: modules/own-page/module.php:30
+#, php-format
+msgid "Lowercase letters, digits and hyphens. Now: %s"
+msgstr ""
+
+#. translators: 1: entered number of characters, 2: smallest allowed number.
+#: modules/passwords/forms.php:34
+#, php-format
+msgid "Length: %1$d, at least %2$d needed"
+msgstr ""
+
+#. translators: 1: entered number of characters.
+#: modules/passwords/forms.php:36
+#, php-format
+msgid "Length: %1$d, that is enough"
+msgstr ""
+
+#. translators: 1: entered number of characters, 2: largest allowed number.
+#: modules/passwords/forms.php:38
+#, php-format
+msgid "Length: %1$d, no more than %2$d allowed"
+msgstr ""
+
+#. translators: 1: smallest number of characters, 2: largest number of characters.
+#: modules/passwords/forms.php:55
+#, php-format
+msgid "From %1$d to %2$d characters. Several words in a row are easy to remember"
+msgstr ""
+
+#: modules/passwords/forms.php:59
+msgid "At least one digit and one symbol, such as ! or #"
+msgstr ""
+
+#: modules/passwords/forms.php:61
+msgid "Without your email, your name or the site name"
+msgstr ""
+
+#: modules/passwords/forms.php:62
+msgid "Not a common password: this is checked when you save"
+msgstr ""
+
+#: modules/passwords/functions.php:25
+msgid "The password contains characters that cannot be read. Type it again."
+msgstr ""
+
+#. translators: %d: number of characters.
+#: modules/passwords/functions.php:34
+#, php-format
+msgid "The password is too long. The maximum number of characters is %d."
+msgstr ""
+
+#. translators: %d: number of characters.
+#: modules/passwords/functions.php:39
+#, php-format
+msgid "The password is too short. The minimum number of characters is %d. Several words in a row work well."
+msgstr ""
+
+#: modules/passwords/functions.php:43
+msgid "Add at least one digit and one symbol, such as ! or #."
+msgstr ""
+
+#. translators: %s: part of the password, letters and digits only.
+#: modules/passwords/functions.php:49
+#, php-format
+msgid "The password contains your email, your name or the site name: %s. Choose something unrelated."
+msgstr ""
+
+#: modules/passwords/functions.php:53
+msgid "This password is too common and easy to guess. Choose another one."
+msgstr ""
+
+#: modules/passwords/functions.php:57
+msgid "This password has appeared in a data breach, so attackers already know it. Choose another one."
+msgstr ""
+
+#: modules/passwords/module.php:38
+msgid "The minimum length cannot be greater than the maximum length."
+msgstr ""
+
+#: modules/passwords/module.php:41
+msgid "Password check"
+msgstr ""
+
+#: modules/passwords/module.php:42
+msgid "Checks a password when a person sets a new one: by a link from an email, in the profile, on registration, over REST and in WooCommerce forms. Common passwords and passwords with the email, the name or the site name are refused. Existing passwords keep working and never expire."
+msgstr ""
+
+#: modules/passwords/module.php:45
+msgid "Minimum length, characters"
+msgstr ""
+
+#: modules/passwords/module.php:46
+msgid "NIST recommends 15 when the password is the only protection and at least 8 with two-factor sign-in."
+msgstr ""
+
+#: modules/passwords/module.php:49
+msgid "Maximum length, characters"
+msgstr ""
+
+#: modules/passwords/module.php:50
+msgid "A longer password is refused, not cut. From 64 to 1024."
+msgstr ""
+
+#: modules/passwords/module.php:53
+msgid "Refuse passwords from data breaches"
+msgstr ""
+
+#: modules/passwords/module.php:54
+msgid "Asks the Have I Been Pwned service. Only the first 5 characters of the password hash are sent, never the password, the email or the site address. If the service does not answer within 2 seconds, the other rules decide."
+msgstr ""
+
+#: modules/passwords/module.php:57
+msgid "Require a digit and a symbol"
+msgstr ""
+
+#: modules/passwords/module.php:58
+msgid "NIST advises against such rules: people make predictable changes such as Password1!, and length protects better."
+msgstr ""
+
+#: modules/sidebar/module.php:23
+msgid "Sign-in slides in from the edge of the screen. Works together with \"Sign-in buttons and links\"."
+msgstr ""
+
+#: modules/sidebar/module.php:26
+msgid "Side"
+msgstr ""
+
+#: modules/sidebar/module.php:28
+msgid "Right"
+msgstr ""
+
+#: modules/sidebar/module.php:29
+msgid "Left"
+msgstr ""
+
+#: modules/two-factor/admin.php:21
+#: modules/two-factor/admin.php:64
+#: modules/two-factor/admin.php:76
+#: modules/two-factor/module.php:40
+msgid "Second step at sign-in"
+msgstr ""
+
+#: modules/two-factor/admin.php:79
+msgid "Manage the second step"
+msgstr ""
+
+#. translators: %s: list of email addresses.
+#: modules/two-factor/admin.php:101
+#, php-format
+msgid "The second step is not required for: %s. Unless the app is set up, these accounts are protected only by a password."
+msgstr ""
+
+#: modules/two-factor/admin.php:103
+msgid "Change"
+msgstr ""
+
+#: modules/two-factor/admin.php:114
+msgid "Exceptions"
+msgstr ""
+
+#: modules/two-factor/admin.php:115
+msgid "These users may sign in with a password alone even if their role requires the second step. Whoever has set up the app is still asked for the code. Use it only for service accounts."
+msgstr ""
+
+#: modules/two-factor/admin.php:129
+msgid "Remove"
+msgstr ""
+
+#: modules/two-factor/admin.php:141
+msgid "Email of the user"
+msgstr ""
+
+#: modules/two-factor/admin.php:144
+msgid "Add an exception"
+msgstr ""
+
+#: modules/two-factor/admin.php:163
+msgid "The exception has been removed."
+msgstr ""
+
+#: modules/two-factor/admin.php:163
+msgid "The exception has been added."
+msgstr ""
+
+#: modules/two-factor/admin.php:165
+msgid "There is no user with this email."
+msgstr ""
+
+#: modules/two-factor/functions.php:392
+msgid "The app can no longer be checked because the security keys of the site have changed. Use a backup code or contact the site administrator."
+msgstr ""
+
+#: modules/two-factor/functions.php:446
+msgid "A code was sent less than a minute ago. Check your email or try again a little later."
+msgstr ""
+
+#. translators: 1: site address, 2: code.
+#: modules/two-factor/functions.php:451
+#, php-format
+msgid "Your code for %1$s: %2$s"
+msgstr ""
+
+#: modules/two-factor/functions.php:452
+msgid "It works once, for 10 minutes. Do not give it to anyone."
+msgstr ""
+
+#: modules/two-factor/functions.php:453
+msgid "If it was not you, change your password: someone knows it."
+msgstr ""
+
+#. translators: %s: site name.
+#: modules/two-factor/functions.php:456
+#, php-format
+msgid "[%s] Sign-in code"
+msgstr ""
+
+#: modules/two-factor/functions.php:459
+msgid "The email could not be sent. Use the app or a backup code."
+msgstr ""
+
+#: modules/two-factor/functions.php:480
+msgid "The code is wrong, expired or already used. Wait for a new one in the app and try again."
+msgstr ""
+
+#: modules/two-factor/functions.php:489
+msgid "The setup has expired. Start again and scan the new code."
+msgstr ""
+
+#: modules/two-factor/manage.php:79
+msgid "Done. You are signed out on other devices. The next sign-in will ask for a code from the app."
+msgstr ""
+
+#: modules/two-factor/manage.php:93
+msgid "Choose what to do."
+msgstr ""
+
+#: modules/two-factor/manage.php:96
+msgid "The second step is required for your account and cannot be turned off."
+msgstr ""
+
+#: modules/two-factor/manage.php:107
+msgid "The second step is off. The next sign-in will ask only for the password."
+msgstr ""
+
+#: modules/two-factor/manage.php:157
+msgid "The password or the code is not correct. A code works only once: wait for a new one in the app."
+msgstr ""
+
+#: modules/two-factor/manage.php:158
+msgid "The password is not correct."
+msgstr ""
+
+#: modules/two-factor/manage.php:187
+msgid "New backup codes. Save them now: they will not be shown again, and the previous ones no longer work."
+msgstr ""
+
+#: modules/two-factor/manage.php:201
+msgid "Your current password"
+msgstr ""
+
+#: modules/two-factor/manage.php:212
+#: templates/step.php:18
+msgid "Continue"
+msgstr ""
+
+#: modules/two-factor/manage.php:225
+msgid "The second step is on"
+msgstr ""
+
+#: modules/two-factor/manage.php:225
+msgid "The second step is off"
+msgstr ""
+
+#: modules/two-factor/manage.php:238
+msgid "After the password, sign-in will ask for a code from an app on your phone. A stolen password alone will not be enough to sign in."
+msgstr ""
+
+#: modules/two-factor/manage.php:244
+msgid "Connect another app or phone"
+msgstr ""
+
+#: modules/two-factor/manage.php:245
+msgid "Get new backup codes"
+msgstr ""
+
+#: modules/two-factor/manage.php:248
+msgid "Turn off the second step"
+msgstr ""
+
+#. translators: %d: number of codes.
+#: modules/two-factor/manage.php:254
+#, php-format
+msgid "Backup codes left: %d."
+msgstr ""
+
+#: modules/two-factor/manage.php:258
+msgid "What to do"
+msgstr ""
+
+#: modules/two-factor/module.php:41
+msgid "After the password, sign-in asks for a code from Google Authenticator or another app. If the phone is lost, a backup code helps. Users who are not required to use it can turn it on in their profile."
+msgstr ""
+
+#: modules/two-factor/module.php:44
+msgid "Required for roles"
+msgstr ""
+
+#: modules/two-factor/module.php:45
+msgid "A user with one of these roles sets up the app at the next sign-in and cannot turn it off. Until then, anyone who knows the password can connect their own app, so ask these users to sign in soon."
+msgstr ""
+
+#: modules/two-factor/module.php:48
+msgid "Allow a code by email instead of the app"
+msgstr ""
+
+#: modules/two-factor/module.php:49
+msgid "Weaker than the app. Whoever gets into the mailbox can reset the password and receive the code too, so both steps depend on one mailbox. Only for users who have already set up the app."
+msgstr ""
+
+#: modules/two-factor/views.php:30
+msgid "Your account needs a second step at sign-in. Set it up once, it takes a minute."
+msgstr ""
+
+#: modules/two-factor/views.php:48
+msgid "Code from the app or from the email"
+msgstr ""
+
+#: modules/two-factor/views.php:48
+msgid "Code from the app"
+msgstr ""
+
+#: modules/two-factor/views.php:51
+msgid "No access to the app?"
+msgstr ""
+
+#: modules/two-factor/views.php:56
+msgid "Backup code"
+msgstr ""
+
+#. translators: %s: partly hidden email address.
+#: modules/two-factor/views.php:63
+#, php-format
+msgid "Send a code to %s"
+msgstr ""
+
+#: modules/two-factor/views.php:81
+msgid "1. Scan the code with Google Authenticator or another authenticator app."
+msgstr ""
+
+#: modules/two-factor/views.php:84
+msgid "QR code for the authenticator app"
+msgstr ""
+
+#: modules/two-factor/views.php:86
+msgid "Open in the app on this phone"
+msgstr ""
+
+#: modules/two-factor/views.php:88
+msgid "Or enter this key by hand:"
+msgstr ""
+
+#: modules/two-factor/views.php:91
+msgid "2. Save the backup codes. Each one replaces the app once if the phone is lost. They will not be shown again."
+msgstr ""
+
+#: modules/two-factor/views.php:94
+msgid "3. Enter the 6 digits shown in the app"
+msgstr ""
+
+#: modules/two-factor/views.php:104
+msgid "Copy all codes"
+msgstr ""
+
+#: modules/two-factor/views.php:109
+msgid "Backup codes"
+msgstr ""
+
+#: modules/two-factor/views.php:112
+msgid "Copied"
+msgstr ""
+
+#: modules/two-factor/views.php:112
+msgid "Could not copy. The codes are selected, copy them by hand."
+msgstr ""
+
+#: modules/two-factor/views.php:171
+msgid "The code is on its way. It works for 10 minutes, only in this browser."
+msgstr ""
+
+#: modules/woocommerce/admin.php:24
+msgid "WooCommerce is not active, so this module does nothing."
+msgstr ""
+
+#: modules/woocommerce/admin.php:26
+msgid "The account page is not chosen in WooCommerce → Settings → Advanced, so the forms of WooCommerce stay in place."
+msgstr ""
+
+#: modules/woocommerce/module.php:15
+msgid "WooCommerce"
+msgstr ""
+
+#: modules/woocommerce/module.php:16
+msgid "Sign-in, registration and password reset in the customer account use the screens of this plugin. Customers manage the second step in their account details. Whether registration is open is decided by the WooCommerce setting."
+msgstr ""
+
+#: modules/woocommerce/templates/checkout.php:20
+msgid "Already have an account?"
+msgstr ""
+
+#: modules/wp-page/module.php:15
+msgid "WordPress sign-in page"
+msgstr ""
+
+#: modules/wp-page/module.php:16
+msgid "The page at the staff address gets the look from the \"Design\" section. Switched off — it stays plain."
+msgstr ""
+
+#: modules/xmlrpc/module.php:16
+msgid "Close XML-RPC"
+msgstr ""
+
+#: modules/xmlrpc/module.php:17
+msgid "An old way to manage the site from other programs, often used to guess passwords. Turn off if you use the WordPress mobile app or Jetpack."
+msgstr ""
+
+#. Plugin description.
+#: portico-login.php:4
+msgid "One secure sign-in for the whole site. Every feature is a separate module that can be switched on and off."
+msgstr ""
+
+#: templates/login.php:15
+#: templates/recover.php:17
+#: templates/register.php:17
+msgid "Email"
+msgstr ""
+
+#: templates/login.php:26
+msgid "Password"
+msgstr ""
+
+#: templates/login.php:35
+msgid "Remember me"
+msgstr ""
+
+#: templates/recover.php:11
+msgid "Enter your email. We will send a link to set a new password."
+msgstr ""
+
+#: templates/recover.php:26
+msgid "Send the link"
+msgstr ""
+
+#: templates/register.php:11
+msgid "Enter your email. We will send a link to set a password."
+msgstr ""
+
+#: templates/reset.php:18
+msgid "Repeat the new password"
+msgstr ""
+
+#: templates/reset.php:22
+msgid "Save the password"
+msgstr ""

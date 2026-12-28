@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "The password contains characters that cannot be read. Type it again."
+msgstr "У паролі є знаки, які не вдалося прочитати. Введіть його ще раз."
+
+msgid "The password is too long. The maximum number of characters is %d."
+msgstr "Пароль задовгий. Найбільша кількість знаків: %d."
+
+msgid "The password is too short. The minimum number of characters is %d. Several words in a row work well."
+msgstr "Пароль закороткий. Найменша кількість знаків: %d. Добре підходять кілька слів поспіль."
+
+msgid "Add at least one digit and one symbol, such as ! or #."
+msgstr "Додайте хоча б одну цифру й один символ, наприклад ! або #."
+
+msgid "The password contains your email, your name or the site name: %s. Choose something unrelated."
+msgstr "У паролі є пошта, ім’я або назва сайту: %s. Придумайте пароль, який із ними не пов’язаний."
+
+msgid "This password is too common and easy to guess. Choose another one."
+msgstr "Цей пароль надто поширений, його легко вгадати. Придумайте інший."
+
+msgid "This password has appeared in a data breach, so attackers already know it. Choose another one."
+msgstr "Цей пароль є в базі витоків, зловмисники його вже знають. Придумайте інший."
+
+msgid "Length: %1$d, at least %2$d needed"
+msgstr "Довжина: %1$d, потрібно щонайменше %2$d"
+
+msgid "Length: %1$d, that is enough"
+msgstr "Довжина: %1$d, цього достатньо"
+
+msgid "Length: %1$d, no more than %2$d allowed"
+msgstr "Довжина: %1$d, можна не більше %2$d"
+
+msgid "From %1$d to %2$d characters. Several words in a row are easy to remember"
+msgstr "Довжина у знаках: від %1$d до %2$d. Кілька слів поспіль легко запам’ятати"
+
+msgid "At least one digit and one symbol, such as ! or #"
+msgstr "Хоча б одна цифра й один символ, наприклад ! або #"
+
+msgid "Without your email, your name or the site name"
+msgstr "Без вашої пошти, імені та назви сайту"
+
+msgid "Not a common password: this is checked when you save"
+msgstr "Не з числа поширених: перевіримо під час збереження"
+
+msgid "The minimum length cannot be greater than the maximum length."
+msgstr "Найменша довжина не може бути більшою за найбільшу."
+
+msgid "Password check"
+msgstr "Перевірка пароля"
+
+msgid "Checks a password when a person sets a new one: by a link from an email, in the profile, on registration, over REST and in WooCommerce forms. Common passwords and passwords with the email, the name or the site name are refused. Existing passwords keep working and never expire."
+msgstr "Перевіряє пароль, коли людина задає новий: за посиланням із листа, у профілі, під час реєстрації, через REST і у формах WooCommerce. Поширені паролі та паролі з поштою, іменем або назвою сайту не приймаються. Старі паролі й далі працюють, терміну дії в них немає."
+
+msgid "Minimum length, characters"
+msgstr "Найменша довжина, знаків"
+
+msgid "NIST recommends 15 when the password is the only protection and at least 8 with two-factor sign-in."
+msgstr "NIST рекомендує 15, якщо пароль — єдиний захист, і щонайменше 8 для входу з другим фактором."
+
+msgid "Maximum length, characters"
+msgstr "Найбільша довжина, знаків"
+
+msgid "A longer password is refused, not cut. From 64 to 1024."
+msgstr "Довший пароль не приймається, а не обрізається. Від 64 до 1024."
+
+msgid "Refuse passwords from data breaches"
+msgstr "Не приймати паролі з витоків"
+
+msgid "Asks the Have I Been Pwned service. Only the first 5 characters of the password hash are sent, never the password, the email or the site address. If the service does not answer within 2 seconds, the other rules decide."
+msgstr "Запитує сервіс Have I Been Pwned. Надсилаються лише перші 5 знаків хеша пароля, але не сам пароль, пошта чи адреса сайту. Якщо сервіс не відповів за 2 секунди, вирішують інші правила."
+
+msgid "Require a digit and a symbol"
+msgstr "Вимагати цифру та символ"
+
+msgid "NIST advises against such rules: people make predictable changes such as Password1!, and length protects better."
+msgstr "NIST не радить таких правил: люди змінюють пароль передбачувано, наприклад Password1!, а довжина захищає краще."

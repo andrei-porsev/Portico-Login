@@ -1,0 +1,193 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Second step at sign-in"
+msgstr "Второй фактор входа"
+
+msgid "After the password, sign-in asks for a code from Google Authenticator or another app. If the phone is lost, a backup code helps. Users who are not required to use it can turn it on in their profile."
+msgstr "После пароля вход спрашивает код из Google Authenticator или другого приложения. Если телефон потерян, поможет резервный код. Кому второй фактор не обязателен, может включить его в профиле."
+
+msgid "Required for roles"
+msgstr "Обязателен для ролей"
+
+msgid "A user with one of these roles sets up the app at the next sign-in and cannot turn it off. Until then, anyone who knows the password can connect their own app, so ask these users to sign in soon."
+msgstr "Пользователь с одной из этих ролей настроит приложение при следующем входе и отключить его не сможет. До этого любой, кто знает пароль, может подключить своё приложение, поэтому попросите этих пользователей войти поскорее."
+
+msgid "Allow a code by email instead of the app"
+msgstr "Разрешить код на почту вместо приложения"
+
+msgid "Weaker than the app. Whoever gets into the mailbox can reset the password and receive the code too, so both steps depend on one mailbox. Only for users who have already set up the app."
+msgstr "Слабее приложения. Кто получит доступ к почте, сможет и сбросить пароль, и получить код: обе проверки зависят от одного ящика. Работает только у тех, кто уже настроил приложение."
+
+msgid "The app can no longer be checked because the security keys of the site have changed. Use a backup code or contact the site administrator."
+msgstr "Код из приложения больше нельзя проверить: на сайте сменились ключи безопасности. Введите резервный код или обратитесь к администратору сайта."
+
+msgid "A code was sent less than a minute ago. Check your email or try again a little later."
+msgstr "Код отправлен меньше минуты назад. Проверьте почту или повторите чуть позже."
+
+msgid "Your code for %1$s: %2$s"
+msgstr "Ваш код для %1$s: %2$s"
+
+msgid "It works once, for 10 minutes. Do not give it to anyone."
+msgstr "Он действует 10 минут и срабатывает один раз. Никому его не сообщайте."
+
+msgid "If it was not you, change your password: someone knows it."
+msgstr "Если это были не вы, смените пароль: его кто-то знает."
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Код для входа"
+
+msgid "The email could not be sent. Use the app or a backup code."
+msgstr "Письмо не отправлено. Введите код из приложения или резервный код."
+
+msgid "The code is wrong, expired or already used. Wait for a new one in the app and try again."
+msgstr "Код неверный, просрочен или уже использован. Дождитесь нового кода в приложении и попробуйте ещё раз."
+
+msgid "The setup has expired. Start again and scan the new code."
+msgstr "Время настройки истекло. Начните заново и отсканируйте новый QR-код."
+
+msgid "Your account needs a second step at sign-in. Set it up once, it takes a minute."
+msgstr "Для вашей учётной записи нужен второй фактор. Настройте его один раз, это займёт минуту."
+
+msgid "Code from the app or from the email"
+msgstr "Код из приложения или из письма"
+
+msgid "Code from the app"
+msgstr "Код из приложения"
+
+msgid "No access to the app?"
+msgstr "Нет доступа к приложению?"
+
+msgid "Backup code"
+msgstr "Резервный код"
+
+msgid "Send a code to %s"
+msgstr "Отправить код на %s"
+
+msgid "1. Scan the code with Google Authenticator or another authenticator app."
+msgstr "1. Отсканируйте QR-код в Google Authenticator или другом приложении для кодов."
+
+msgid "QR code for the authenticator app"
+msgstr "QR-код для приложения"
+
+msgid "Open in the app on this phone"
+msgstr "Открыть в приложении на этом телефоне"
+
+msgid "Or enter this key by hand:"
+msgstr "Или введите этот ключ вручную:"
+
+msgid "2. Save the backup codes. Each one replaces the app once if the phone is lost. They will not be shown again."
+msgstr "2. Сохраните резервные коды. Если телефон потерян, каждый из них один раз заменит приложение. Больше они не появятся."
+
+msgid "3. Enter the 6 digits shown in the app"
+msgstr "3. Введите 6 цифр из приложения"
+
+msgid "Copy all codes"
+msgstr "Скопировать все коды"
+
+msgid "Backup codes"
+msgstr "Резервные коды"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Could not copy. The codes are selected, copy them by hand."
+msgstr "Не удалось скопировать. Коды выделены, скопируйте их вручную."
+
+msgid "The code is on its way. It works for 10 minutes, only in this browser."
+msgstr "Код отправлен. Он действует 10 минут и только в этом браузере."
+
+msgid "The form has expired. Please try again."
+msgstr "Форма устарела. Попробуйте ещё раз."
+
+msgid "Done. You are signed out on other devices. The next sign-in will ask for a code from the app."
+msgstr "Готово. На других устройствах вы вышли. При следующем входе понадобится код из приложения."
+
+msgid "Choose what to do."
+msgstr "Выберите, что сделать."
+
+msgid "The second step is required for your account and cannot be turned off."
+msgstr "Для вашей учётной записи второй фактор обязателен, отключить его нельзя."
+
+msgid "The second step is off. The next sign-in will ask only for the password."
+msgstr "Второй фактор отключён. При следующем входе понадобится только пароль."
+
+msgid "The password or the code is not correct. A code works only once: wait for a new one in the app."
+msgstr "Неверный пароль или код. Код срабатывает один раз: дождитесь нового в приложении."
+
+msgid "The password is not correct."
+msgstr "Неверный пароль."
+
+msgid "New backup codes. Save them now: they will not be shown again, and the previous ones no longer work."
+msgstr "Новые резервные коды. Сохраните их сейчас: больше они не появятся, а прежние уже не действуют."
+
+msgid "Your current password"
+msgstr "Ваш текущий пароль"
+
+msgid "Continue"
+msgstr "Продолжить"
+
+msgid "The second step is on"
+msgstr "Второй фактор включён"
+
+msgid "The second step is off"
+msgstr "Второй фактор выключен"
+
+msgid "After the password, sign-in will ask for a code from an app on your phone. A stolen password alone will not be enough to sign in."
+msgstr "После пароля понадобится код из приложения на телефоне. Одного украденного пароля для входа не хватит."
+
+msgid "Connect another app or phone"
+msgstr "Подключить другое приложение или телефон"
+
+msgid "Get new backup codes"
+msgstr "Получить новые резервные коды"
+
+msgid "Turn off the second step"
+msgstr "Отключить второй фактор"
+
+msgid "Backup codes left: %d."
+msgstr "Осталось резервных кодов: %d."
+
+msgid "What to do"
+msgstr "Что сделать"
+
+msgid "Manage the second step"
+msgstr "Управлять вторым фактором"
+
+msgid "The second step is not required for: %s. Unless the app is set up, these accounts are protected only by a password."
+msgstr "Второй фактор не обязателен для: %s. Если приложение не настроено, эти учётные записи защищает только пароль."
+
+msgid "Change"
+msgstr "Изменить"
+
+msgid "Exceptions"
+msgstr "Исключения"
+
+msgid "These users may sign in with a password alone even if their role requires the second step. Whoever has set up the app is still asked for the code. Use it only for service accounts."
+msgstr "Эти пользователи могут входить только по паролю, даже если для их роли второй фактор обязателен. Кто настроил приложение, код вводит всё равно. Используйте только для служебных учётных записей."
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Email of the user"
+msgstr "Email пользователя"
+
+msgid "Add an exception"
+msgstr "Добавить исключение"
+
+msgid "You are not allowed to change these settings."
+msgstr "У вас нет прав менять эти настройки."
+
+msgid "The exception has been removed."
+msgstr "Исключение убрано."
+
+msgid "The exception has been added."
+msgstr "Исключение добавлено."
+
+msgid "There is no user with this email."
+msgstr "Пользователя с такой почтой нет."

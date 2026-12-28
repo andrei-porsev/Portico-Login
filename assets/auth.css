@@ -1,0 +1,153 @@
+/* Portico form screens: neutral look. The design changes the --portico-* variables. */
+
+.portico {
+	--portico-surface: #fff;
+	--portico-text: #1d2327;
+	--portico-muted: #50575e;
+	--portico-line: #8c8f94;
+	--portico-accent: #135e96;
+	--portico-on-accent: #fff;
+	--portico-error: #b32d2e;
+	--portico-focus: #135e96;
+	--portico-radius: 4px;
+	--portico-gap: 16px;
+	--portico-padding: 24px;
+	--portico-font: inherit;
+
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--portico-gap);
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 400px;
+	padding: var(--portico-padding);
+	border-radius: var(--portico-radius);
+	background: var(--portico-surface);
+	color: var(--portico-text);
+	font-family: var(--portico-font);
+	font-size: 16px;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+
+.portico *,
+.portico *::before {
+	box-sizing: border-box;
+}
+
+.portico :is(h2, p, ul) {
+	margin: 0;
+	padding: 0;
+}
+
+.portico .portico__title {
+	color: inherit;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+.portico__text {
+	color: var(--portico-muted);
+}
+
+.portico .portico__form {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--portico-gap);
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+	overflow: visible;
+}
+
+.portico__field {
+	display: grid;
+	gap: 6px;
+}
+
+.portico .portico__label {
+	color: inherit;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+/* input in the selector overrides the field styles of wp-login.php. */
+.portico input.portico__input {
+	width: 100%;
+	min-height: 44px;
+	margin: 0;
+	padding: 8px 12px;
+	border: 1px solid var(--portico-line);
+	border-radius: var(--portico-radius);
+	background: var(--portico-surface);
+	color: inherit;
+	font: inherit;
+}
+
+.portico input.portico__input[aria-invalid] {
+	border-color: var(--portico-error);
+}
+
+.portico__check {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	min-height: 24px;
+}
+
+.portico .portico__check input {
+	flex: none;
+	margin: 0;
+}
+
+.portico .portico__button {
+	min-height: 44px;
+	padding: 8px 16px;
+	border: 1px solid transparent;
+	border-radius: var(--portico-radius);
+	background: var(--portico-accent);
+	color: var(--portico-on-accent);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.portico .portico__button:hover {
+	filter: brightness(0.9);
+}
+
+.portico :is(a, button, input):focus-visible {
+	outline: 2px solid var(--portico-focus);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+.portico .portico__notice,
+.portico .portico__error {
+	padding: 8px 12px;
+	border-inline-start: 4px solid var(--portico-accent);
+}
+
+.portico .portico__error {
+	border-color: var(--portico-error);
+}
+
+.portico .portico__field-error {
+	color: var(--portico-error);
+	font-size: 14px;
+}
+
+.portico__links {
+	display: grid;
+	gap: 8px;
+	list-style: none;
+}
+
+.portico .portico__link {
+	display: inline-block;
+	min-height: 24px;
+	color: var(--portico-accent);
+}

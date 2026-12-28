@@ -1,0 +1,313 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Look of the sign-in screens"
+msgstr "Вид экранов входа"
+
+msgid "One look for every page with the plugin forms. Switch it off to return to the plain one."
+msgstr "Единый вид для всех страниц с формами плагина. Выключите, чтобы вернуть простой."
+
+msgid "Button contrast %s : 1, easy to read."
+msgstr "Контраст кнопки %s : 1, читается хорошо."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Проверьте почту. Если у этого адреса есть учётная запись, мы отправили ссылку для нового пароля."
+
+msgid "Choose image"
+msgstr "Выбрать картинку"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Download the saved look"
+msgstr "Скачать сохранённый вид"
+
+msgid "Enter the password again."
+msgstr "Введите пароль ещё раз."
+
+msgid "File with a look"
+msgstr "Файл с видом"
+
+msgid "Move to another site"
+msgstr "Перенос на другой сайт"
+
+msgid "The chosen color was hard to read, %s is used instead."
+msgstr "Выбранный цвет плохо читался, вместо него — %s."
+
+msgid "The file holds only the look: colors, texts, layout. It has no secrets and no sign-in address. Images stay on this site, choose them again on the new one."
+msgstr "В файле только вид: цвета, тексты, раскладка. Секретов и адреса входа в нём нет. Картинки остаются на этом сайте, на новом выберите их заново."
+
+msgid "The look from the file is applied."
+msgstr "Вид из файла применён."
+
+msgid "The look from the file replaces the saved one at once."
+msgstr "Вид из файла сразу заменит сохранённый."
+
+msgid "The preview did not load. Reload the page and try again."
+msgstr "Предпросмотр не загрузился. Обновите страницу и попробуйте ещё раз."
+
+msgid "This is not a file with a look saved by this plugin."
+msgstr "Это не файл с видом, сохранённый этим плагином."
+
+msgid "Upload the look"
+msgstr "Загрузить вид"
+
+msgid "Wrong email or password."
+msgstr "Неверный email или пароль."
+
+msgid "You are not allowed to change these settings."
+msgstr "У вас нет прав менять эти настройки."
+
+msgid "%s: palette"
+msgstr "%s: палитра"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Colors"
+msgstr "Цвета"
+
+msgid "Computer"
+msgstr "Компьютер"
+
+msgid "Fields and button"
+msgstr "Поля и кнопка"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Layout"
+msgstr "Раскладка"
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "New password"
+msgstr "Новый пароль"
+
+msgid "Password reset"
+msgstr "Восстановление пароля"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Preview of the sign-in screen"
+msgstr "Предпросмотр экрана входа"
+
+msgid "Preview width"
+msgstr "Ширина предпросмотра"
+
+msgid "Registration"
+msgstr "Регистрация"
+
+msgid "Remove image"
+msgstr "Убрать картинку"
+
+msgid "Screen"
+msgstr "Экран"
+
+msgid "Second step"
+msgstr "Второй шаг"
+
+msgid "Sign-in"
+msgstr "Вход"
+
+msgid "Sign-in with an error"
+msgstr "Вход с ошибкой"
+
+msgid "Switch the module on and save to set up the look."
+msgstr "Чтобы настроить вид, включите модуль и сохраните."
+
+msgid "Texts"
+msgstr "Тексты"
+
+msgid "The preview shows changes that are not saved yet. Nobody signs in here."
+msgstr "Предпросмотр показывает ещё не сохранённые изменения. Вход здесь не выполняется."
+
+msgid "Undo unsaved changes"
+msgstr "Отменить несохранённое"
+
+msgid "Another image"
+msgstr "Другая картинка"
+
+msgid "As on the visitor’s device"
+msgstr "Как на устройстве посетителя"
+
+msgid "Background color"
+msgstr "Цвет фона"
+
+msgid "Background image"
+msgstr "Картинка фона"
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "Button and link color"
+msgstr "Цвет кнопки и ссылок"
+
+msgid "By device: visitors with the other theme get the opposite set with your accent color."
+msgstr "По устройству: посетители с другой темой видят противоположный набор с вашим цветом кнопки."
+
+msgid "Choose an image from the media library."
+msgstr "Выберите картинку из медиатеки."
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "Color scheme"
+msgstr "Цветовая схема"
+
+msgid "Corner radius of fields and the button, px"
+msgstr "Скругление полей и кнопки, px"
+
+msgid "Corner radius of the form, px"
+msgstr "Скругление формы, px"
+
+msgid "Dark"
+msgstr "Тёмный"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Empty colors come from the set. A color that is hard to read is made darker or lighter."
+msgstr "Пустые цвета берутся из набора. Цвет, который плохо читается, станет темнее или светлее."
+
+msgid "Empty — the site title."
+msgstr "Пусто — название сайта."
+
+msgid "Fields"
+msgstr "Поля"
+
+msgid "Filled"
+msgstr "Залитая"
+
+msgid "Fonts of the device or the theme; nothing is loaded from other services."
+msgstr "Шрифты устройства или темы: со сторонних сервисов ничего не загружается."
+
+msgid "For example, how to contact support."
+msgstr "Например, как связаться с поддержкой."
+
+msgid "Form color"
+msgstr "Цвет формы"
+
+msgid "Form first, then the logo"
+msgstr "Сначала форма, потом логотип"
+
+msgid "Frame"
+msgstr "Рамка"
+
+msgid "From the set"
+msgstr "Из набора"
+
+msgid "Gradient"
+msgstr "Градиент"
+
+msgid "Gradient angle, degrees"
+msgstr "Угол градиента, градусы"
+
+msgid "How much of the background color covers the image."
+msgstr "Насколько цвет фона закрывает картинку."
+
+msgid "Image"
+msgstr "Картинка"
+
+msgid "Image veil, %"
+msgstr "Вуаль поверх картинки, %"
+
+msgid "Light"
+msgstr "Светлый"
+
+msgid "Line below"
+msgstr "Линия снизу"
+
+msgid "Lock rings around the logo"
+msgstr "Кольца замка вокруг логотипа"
+
+msgid "Logo first, then the form"
+msgstr "Сначала логотип, потом форма"
+
+msgid "Logo height, px"
+msgstr "Высота логотипа, px"
+
+msgid "Logo image"
+msgstr "Картинка логотипа"
+
+msgid "Monospace"
+msgstr "Моноширинный"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "No logo"
+msgstr "Без логотипа"
+
+msgid "On a phone the logo is always above the form."
+msgstr "На телефоне логотип всегда над формой."
+
+msgid "One column"
+msgstr "Одна колонка"
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Outline"
+msgstr "Контурная"
+
+msgid "Ready-made set"
+msgstr "Готовый набор"
+
+msgid "Same for everyone"
+msgstr "Одинаковая для всех"
+
+msgid "Second gradient color"
+msgstr "Второй цвет градиента"
+
+msgid "Sections"
+msgstr "Секции"
+
+msgid "Serif"
+msgstr "С засечками"
+
+msgid "Show the name and description"
+msgstr "Показывать название и описание"
+
+msgid "Shown when there is room for two sections. Empty — the site tagline."
+msgstr "Видно, когда помещаются две секции. Пусто — краткое описание сайта."
+
+msgid "Site colors"
+msgstr "Цвета сайта"
+
+msgid "Site font"
+msgstr "Шрифт сайта"
+
+msgid "Site logo or icon"
+msgstr "Логотип или значок сайта"
+
+msgid "System"
+msgstr "Системный"
+
+msgid "Shown as"
+msgstr "Показать как"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Text color"
+msgstr "Цвет текста"
+
+msgid "Text under the form"
+msgstr "Текст под формой"
+
+msgid "The first one is the background color."
+msgstr "Первый — цвет фона."
+
+msgid "Two sections"
+msgstr "Две секции"

@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "The password contains characters that cannot be read. Type it again."
+msgstr "В пароле есть знаки, которые не удалось прочитать. Введите его ещё раз."
+
+msgid "The password is too long. The maximum number of characters is %d."
+msgstr "Пароль слишком длинный. Наибольшее число знаков: %d."
+
+msgid "The password is too short. The minimum number of characters is %d. Several words in a row work well."
+msgstr "Пароль слишком короткий. Наименьшее число знаков: %d. Хорошо подходят несколько слов подряд."
+
+msgid "Add at least one digit and one symbol, such as ! or #."
+msgstr "Добавьте хотя бы одну цифру и один символ, например ! или #."
+
+msgid "The password contains your email, your name or the site name: %s. Choose something unrelated."
+msgstr "В пароле есть почта, имя или название сайта: %s. Придумайте пароль, который с ними не связан."
+
+msgid "This password is too common and easy to guess. Choose another one."
+msgstr "Этот пароль слишком распространён, его легко угадать. Придумайте другой."
+
+msgid "This password has appeared in a data breach, so attackers already know it. Choose another one."
+msgstr "Этот пароль есть в базе утечек, злоумышленники его уже знают. Придумайте другой."
+
+msgid "Length: %1$d, at least %2$d needed"
+msgstr "Длина: %1$d, нужно не меньше %2$d"
+
+msgid "Length: %1$d, that is enough"
+msgstr "Длина: %1$d, этого достаточно"
+
+msgid "Length: %1$d, no more than %2$d allowed"
+msgstr "Длина: %1$d, можно не больше %2$d"
+
+msgid "From %1$d to %2$d characters. Several words in a row are easy to remember"
+msgstr "Длина в знаках: от %1$d до %2$d. Несколько слов подряд легко запомнить"
+
+msgid "At least one digit and one symbol, such as ! or #"
+msgstr "Хотя бы одна цифра и один символ, например ! или #"
+
+msgid "Without your email, your name or the site name"
+msgstr "Без вашей почты, имени и названия сайта"
+
+msgid "Not a common password: this is checked when you save"
+msgstr "Не из числа распространённых: проверим при сохранении"
+
+msgid "The minimum length cannot be greater than the maximum length."
+msgstr "Наименьшая длина не может быть больше наибольшей."
+
+msgid "Password check"
+msgstr "Проверка пароля"
+
+msgid "Checks a password when a person sets a new one: by a link from an email, in the profile, on registration, over REST and in WooCommerce forms. Common passwords and passwords with the email, the name or the site name are refused. Existing passwords keep working and never expire."
+msgstr "Проверяет пароль, когда человек задаёт новый: по ссылке из письма, в профиле, при регистрации, через REST и в формах WooCommerce. Распространённые пароли и пароли с почтой, именем или названием сайта не принимаются. Старые пароли продолжают работать, срока действия у них нет."
+
+msgid "Minimum length, characters"
+msgstr "Наименьшая длина, знаков"
+
+msgid "NIST recommends 15 when the password is the only protection and at least 8 with two-factor sign-in."
+msgstr "NIST рекомендует 15, если пароль — единственная защита, и не меньше 8 при входе со вторым фактором."
+
+msgid "Maximum length, characters"
+msgstr "Наибольшая длина, знаков"
+
+msgid "A longer password is refused, not cut. From 64 to 1024."
+msgstr "Более длинный пароль не принимается, а не обрезается. От 64 до 1024."
+
+msgid "Refuse passwords from data breaches"
+msgstr "Не принимать пароли из утечек"
+
+msgid "Asks the Have I Been Pwned service. Only the first 5 characters of the password hash are sent, never the password, the email or the site address. If the service does not answer within 2 seconds, the other rules decide."
+msgstr "Запрашивает сервис Have I Been Pwned. Уходят только первые 5 знаков хеша пароля, но не сам пароль, почта или адрес сайта. Если сервис не ответил за 2 секунды, решают остальные правила."
+
+msgid "Require a digit and a symbol"
+msgstr "Требовать цифру и символ"
+
+msgid "NIST advises against such rules: people make predictable changes such as Password1!, and length protects better."
+msgstr "NIST не рекомендует такие правила: люди меняют пароль предсказуемо, например Password1!, а длина защищает лучше."

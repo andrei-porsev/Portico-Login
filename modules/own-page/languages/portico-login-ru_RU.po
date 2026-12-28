@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Own sign-in page"
+msgstr "Своя страница входа"
+
+msgid "A separate page for visitors: sign-in, registration and password reset. It never shows the staff address."
+msgstr "Отдельная страница для посетителей: вход, регистрация и восстановление пароля. Адрес для сотрудников она не показывает."
+
+msgid "Page address"
+msgstr "Адрес страницы"
+
+msgid "Lowercase letters, digits and hyphens. Now: %s"
+msgstr "Строчные латинские буквы, цифры и дефисы. Сейчас: %s"
+
+msgid "Use 3–60 lowercase letters, digits and hyphens."
+msgstr "Нужно 3–60 строчных латинских букв, цифр и дефисов."
+
+msgid "Turn on pretty permalinks first: Settings → Permalinks."
+msgstr "Сначала включите понятные адреса: «Настройки» → «Постоянные ссылки»."
+
+msgid "This address is already used on the site."
+msgstr "Этот адрес на сайте уже занят."
+
+msgid "Back to %s"
+msgstr "На главную: %s"
+
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr "Проверьте почту. Если адрес указан верно, мы отправили письмо с дальнейшими шагами."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Проверьте почту. Если у этого адреса есть учётная запись, мы отправили ссылку для нового пароля."
+
+msgid "Registration is closed."
+msgstr "Регистрация закрыта."
+
+msgid "The password has been changed. Sign in with the new password."
+msgstr "Пароль изменён. Войдите с новым паролем."

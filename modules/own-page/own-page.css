@@ -1,0 +1,70 @@
+/* Custom portico login page. Neutral look without the Design module. */
+
+.portico-page {
+	margin: 0;
+	background: #f0f0f1;
+	color: #1d2327;
+	font-family: system-ui, sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+/* Page heading for screen readers: the visible one is inside the screen. */
+.portico-page__title {
+	position: absolute;
+	inline-size: 1px;
+	block-size: 1px;
+	margin: 0;
+	overflow: clip;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.portico-page__main {
+	display: grid;
+	grid-template-columns: minmax(0, 400px);
+	gap: 16px;
+	place-content: safe center;
+	box-sizing: border-box;
+	min-block-size: 100vh;
+	min-block-size: 100dvh;
+	padding: 24px 12px;
+}
+
+.portico-page__back {
+	margin: 0;
+	font-size: 14px;
+	overflow-wrap: anywhere;
+}
+
+.portico-page__back a {
+	display: inline-block;
+	min-block-size: 24px;
+	color: var(--portico-frame-bg-muted, #50575e);
+	text-underline-offset: 4px;
+}
+
+.portico-page__back a:focus-visible {
+	outline: 2px solid var(--portico-frame-bg-accent, #135e96);
+	outline-offset: 2px;
+}
+
+.portico-page__back a:active {
+	text-decoration-thickness: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.portico-page__back a:hover {
+		color: var(--portico-frame-bg-text, #1d2327);
+	}
+}
+
+@container portico-frame (width >= 900px) {
+	.portico-frame--split .portico-page__back a {
+		color: var(--portico-frame-muted);
+	}
+
+	.portico-frame--split .portico-page__back a:focus-visible {
+		outline-color: var(--portico-frame-accent);
+	}
+}

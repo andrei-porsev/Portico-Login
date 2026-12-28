@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Close application passwords"
+msgstr "Закрыть пароли приложений"
+
+msgid "Separate passwords for other programs. They work without the two-factor step. Turn off only if a program connects to the site this way."
+msgstr "Отдельные пароли для других программ. Они работают без второго фактора. Выключайте, только если какая-то программа подключается к сайту этим способом."

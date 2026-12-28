@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Sign-in buttons and links"
+msgstr "Кнопки и ссылки входа"
+
+msgid "The \"Sign-in\" block, the [portico] shortcode and the portico-open CSS class. Without JavaScript they lead to the sign-in page."
+msgstr "Блок «Вход», шорткод [portico] и CSS-класс portico-open. Без JavaScript ведут на страницу входа."
+
+msgid "Open sign-in as"
+msgstr "Как открывать вход"
+
+msgid "A block or a shortcode can choose its own. If the chosen module below is switched off, the page opens."
+msgstr "Блок и шорткод могут задать свой вариант. Если выбранный модуль ниже выключен, откроется страница."
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Modal window"
+msgstr "Модальное окно"
+
+msgid "Sidebar"
+msgstr "Боковая панель"
+
+msgid "Ordinary links too"
+msgstr "Обычные ссылки тоже"
+
+msgid "Links to the public sign-in page in menus and content open the same way."
+msgstr "Ссылки на публичную страницу входа в меню и тексте открываются так же."
+
+msgid "There is no public sign-in page. Switch on \"Own sign-in page\": without it the buttons do not work for visitors without JavaScript."
+msgstr "Публичной страницы входа нет. Включите модуль «Своя страница входа»: без него кнопки не работают у посетителей без JavaScript."
+
+msgid "The chosen way to open sign-in is switched off, so the buttons lead to the page."
+msgstr "Выбранный способ открывать вход выключен, поэтому кнопки ведут на страницу."
+
+msgid "My account"
+msgstr "Мой кабинет"
+
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Sign-in"
+msgstr "Вход"
+
+msgid "A button that opens sign-in. Signed-in visitors see their account and sign-out."
+msgstr "Кнопка, которая открывает вход. Вошедшие видят кабинет и выход."
+
+msgid "As in the plugin settings"
+msgstr "Как в настройках плагина"
+
+msgid "Look"
+msgstr "Вид"
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "Link"
+msgstr "Ссылка"
+
+msgid "Signed-in visitors see"
+msgstr "Вошедшие видят"
+
+msgid "Account and sign-out"
+msgstr "Кабинет и выход"
+
+msgid "Sign-out"
+msgstr "Выход"
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Check your email. If the address is correct, we have sent a message with the next steps."
+msgstr "Проверьте почту. Если адрес указан верно, мы отправили письмо с дальнейшими шагами."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Проверьте почту. Если у этого адреса есть учётная запись, мы отправили ссылку для нового пароля."
+
+msgid "Registration is closed."
+msgstr "Регистрация закрыта."
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Checking…"
+msgstr "Проверяем…"
+
+msgid "No connection to the site. Check the internet and try again."
+msgstr "Нет связи с сайтом. Проверьте интернет и попробуйте ещё раз."
+
+msgid "You have not finished signing in. You can come back to this step within 10 minutes after entering the password."
+msgstr "Вход не завершён. Вернуться к этому шагу можно в течение 10 минут после ввода пароля."
+
+msgid "Continue signing in"
+msgstr "Продолжить вход"

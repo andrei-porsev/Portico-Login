@@ -1,0 +1,139 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Event log"
+msgstr "Журнал подій"
+
+msgid "Sign-ins, refusals, locks and changes of settings. Passwords and codes are never stored."
+msgstr "Входи, відмови, блокування та зміни налаштувань. Паролі й коди не зберігаються."
+
+msgid "Keep events, days"
+msgstr "Зберігати події, днів"
+
+msgid "Signed in"
+msgstr "Вхід"
+
+msgid "Sign-in refused"
+msgstr "Відмова у вході"
+
+msgid "Extra step failed"
+msgstr "Додатковий крок не пройдено"
+
+msgid "Too many attempts, pause"
+msgstr "Багато спроб, пауза"
+
+msgid "Signed in by another plugin"
+msgstr "Вхід виконано іншим плагіном"
+
+msgid "Sign-in by another plugin refused"
+msgstr "Відмова у вході через інший плагін"
+
+msgid "Account created"
+msgstr "Створено обліковий запис"
+
+msgid "Password recovery requested"
+msgstr "Запит на відновлення пароля"
+
+msgid "Password changed by link"
+msgstr "Пароль змінено за посиланням"
+
+msgid "Email was not sent"
+msgstr "Лист не надіслано"
+
+msgid "Settings changed"
+msgstr "Змінено налаштування"
+
+msgid "Wrong password"
+msgstr "Неправильний пароль"
+
+msgid "No such account"
+msgstr "Немає такого облікового запису"
+
+msgid "Username instead of email"
+msgstr "Логін замість email"
+
+msgid "Wrong application password"
+msgstr "Неправильний пароль застосунку"
+
+msgid "Extra step is required"
+msgstr "Потрібен додатковий крок"
+
+msgid "By IP address"
+msgstr "За IP-адресою"
+
+msgid "By account"
+msgstr "За обліковим записом"
+
+msgid "By account on a known device"
+msgstr "За обліковим записом на знайомому пристрої"
+
+msgid "Reset to defaults"
+msgstr "Скидання до початкових"
+
+msgid "Second factor turned on"
+msgstr "Другий фактор увімкнено"
+
+msgid "Second factor app replaced"
+msgstr "Застосунок другого фактора замінено"
+
+msgid "Second factor turned off"
+msgstr "Другий фактор вимкнено"
+
+msgid "Second factor reset by administrator"
+msgstr "Другий фактор скинуто адміністратором"
+
+msgid "New backup codes created"
+msgstr "Створено нові резервні коди"
+
+msgid "Backup code used"
+msgstr "Використано резервний код"
+
+msgid "Sign-in code sent by email"
+msgstr "Код для входу надіслано на пошту"
+
+msgid "Second factor made optional for the user"
+msgstr "Другий фактор став необов’язковим для користувача"
+
+msgid "Second factor exception removed"
+msgstr "Виняток із другого фактора скасовано"
+
+msgid "Second factor"
+msgstr "Другий фактор"
+
+msgid "Sign-in events"
+msgstr "Події входу"
+
+msgid "Sign-in events were not deleted: database error."
+msgstr "Події входу не видалено: помилка бази даних."
+
+msgid "Events"
+msgstr "Події"
+
+msgid "Nothing has been recorded yet."
+msgstr "Записів поки немає."
+
+msgid "Time"
+msgstr "Час"
+
+msgid "Event"
+msgstr "Подія"
+
+msgid "Account"
+msgstr "Обліковий запис"
+
+msgid "IP address"
+msgstr "IP-адреса"
+
+msgid "Details"
+msgstr "Подробиці"
+
+msgid "Newer"
+msgstr "Новіші"
+
+msgid "Older"
+msgstr "Старіші"

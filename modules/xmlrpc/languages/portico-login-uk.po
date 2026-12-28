@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Close XML-RPC"
+msgstr "Закрити XML-RPC"
+
+msgid "An old way to manage the site from other programs, often used to guess passwords. Turn off if you use the WordPress mobile app or Jetpack."
+msgstr "Старий спосіб керувати сайтом з інших програм, через нього часто підбирають паролі. Вимкніть, якщо користуєтеся мобільним застосунком WordPress або Jetpack."

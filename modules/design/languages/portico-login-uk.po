@@ -1,0 +1,313 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Portico Login\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Look of the sign-in screens"
+msgstr "Вигляд екранів входу"
+
+msgid "One look for every page with the plugin forms. Switch it off to return to the plain one."
+msgstr "Єдиний вигляд для всіх сторінок із формами плагіна. Вимкніть, щоб повернути простий."
+
+msgid "Button contrast %s : 1, easy to read."
+msgstr "Контраст кнопки %s : 1, читається добре."
+
+msgid "Check your email. If this address has an account, we have sent a link to set a new password."
+msgstr "Перевірте пошту. Якщо для цієї адреси є обліковий запис, ми надіслали посилання для нового пароля."
+
+msgid "Choose image"
+msgstr "Вибрати зображення"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Download the saved look"
+msgstr "Завантажити збережений вигляд"
+
+msgid "Enter the password again."
+msgstr "Введіть пароль ще раз."
+
+msgid "File with a look"
+msgstr "Файл із виглядом"
+
+msgid "Move to another site"
+msgstr "Перенесення на інший сайт"
+
+msgid "The chosen color was hard to read, %s is used instead."
+msgstr "Вибраний колір погано читався, замість нього — %s."
+
+msgid "The file holds only the look: colors, texts, layout. It has no secrets and no sign-in address. Images stay on this site, choose them again on the new one."
+msgstr "У файлі лише вигляд: кольори, тексти, розкладка. Секретів та адреси входу в ньому немає. Зображення залишаються на цьому сайті, на новому виберіть їх знову."
+
+msgid "The look from the file is applied."
+msgstr "Вигляд із файлу застосовано."
+
+msgid "The look from the file replaces the saved one at once."
+msgstr "Вигляд із файлу одразу замінить збережений."
+
+msgid "The preview did not load. Reload the page and try again."
+msgstr "Попередній перегляд не завантажився. Оновіть сторінку та спробуйте ще раз."
+
+msgid "This is not a file with a look saved by this plugin."
+msgstr "Це не файл із виглядом, збережений цим плагіном."
+
+msgid "Upload the look"
+msgstr "Застосувати вигляд із файлу"
+
+msgid "Wrong email or password."
+msgstr "Неправильний email або пароль."
+
+msgid "You are not allowed to change these settings."
+msgstr "У вас немає прав змінювати ці налаштування."
+
+msgid "%s: palette"
+msgstr "%s: палітра"
+
+msgid "Background"
+msgstr "Тло"
+
+msgid "Colors"
+msgstr "Кольори"
+
+msgid "Computer"
+msgstr "Комп’ютер"
+
+msgid "Fields and button"
+msgstr "Поля та кнопка"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Layout"
+msgstr "Розкладка"
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Message"
+msgstr "Повідомлення"
+
+msgid "New password"
+msgstr "Новий пароль"
+
+msgid "Password reset"
+msgstr "Відновлення пароля"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Preview of the sign-in screen"
+msgstr "Попередній перегляд екрана входу"
+
+msgid "Preview width"
+msgstr "Ширина перегляду"
+
+msgid "Registration"
+msgstr "Реєстрація"
+
+msgid "Remove image"
+msgstr "Прибрати зображення"
+
+msgid "Screen"
+msgstr "Екран"
+
+msgid "Second step"
+msgstr "Другий крок"
+
+msgid "Sign-in"
+msgstr "Вхід"
+
+msgid "Sign-in with an error"
+msgstr "Вхід із помилкою"
+
+msgid "Switch the module on and save to set up the look."
+msgstr "Щоб налаштувати вигляд, увімкніть модуль і збережіть."
+
+msgid "Texts"
+msgstr "Тексти"
+
+msgid "The preview shows changes that are not saved yet. Nobody signs in here."
+msgstr "Перегляд показує ще не збережені зміни. Вхід тут не виконується."
+
+msgid "Undo unsaved changes"
+msgstr "Скасувати незбережене"
+
+msgid "Another image"
+msgstr "Інше зображення"
+
+msgid "As on the visitor’s device"
+msgstr "Як на пристрої відвідувача"
+
+msgid "Background color"
+msgstr "Колір тла"
+
+msgid "Background image"
+msgstr "Зображення тла"
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "Button and link color"
+msgstr "Колір кнопки та посилань"
+
+msgid "By device: visitors with the other theme get the opposite set with your accent color."
+msgstr "За пристроєм: відвідувачі з іншою темою бачать протилежний набір із вашим кольором кнопки."
+
+msgid "Choose an image from the media library."
+msgstr "Виберіть зображення з медіатеки."
+
+msgid "Color"
+msgstr "Колір"
+
+msgid "Color scheme"
+msgstr "Колірна схема"
+
+msgid "Corner radius of fields and the button, px"
+msgstr "Заокруглення полів і кнопки, px"
+
+msgid "Corner radius of the form, px"
+msgstr "Заокруглення форми, px"
+
+msgid "Dark"
+msgstr "Темний"
+
+msgid "Description"
+msgstr "Опис"
+
+msgid "Empty colors come from the set. A color that is hard to read is made darker or lighter."
+msgstr "Порожні кольори беруться з набору. Колір, який погано читається, стане темнішим або світлішим."
+
+msgid "Empty — the site title."
+msgstr "Порожньо — назва сайту."
+
+msgid "Fields"
+msgstr "Поля"
+
+msgid "Filled"
+msgstr "Із заливкою"
+
+msgid "Fonts of the device or the theme; nothing is loaded from other services."
+msgstr "Шрифти пристрою або теми: зі сторонніх сервісів нічого не завантажується."
+
+msgid "For example, how to contact support."
+msgstr "Наприклад, як зв’язатися з підтримкою."
+
+msgid "Form color"
+msgstr "Колір форми"
+
+msgid "Form first, then the logo"
+msgstr "Спочатку форма, потім логотип"
+
+msgid "Frame"
+msgstr "Рамка"
+
+msgid "From the set"
+msgstr "Із набору"
+
+msgid "Gradient"
+msgstr "Градієнт"
+
+msgid "Gradient angle, degrees"
+msgstr "Кут градієнта, градуси"
+
+msgid "How much of the background color covers the image."
+msgstr "Наскільки колір тла закриває зображення."
+
+msgid "Image"
+msgstr "Зображення"
+
+msgid "Image veil, %"
+msgstr "Вуаль поверх зображення, %"
+
+msgid "Light"
+msgstr "Світлий"
+
+msgid "Line below"
+msgstr "Лінія знизу"
+
+msgid "Lock rings around the logo"
+msgstr "Кільця замка навколо логотипа"
+
+msgid "Logo first, then the form"
+msgstr "Спочатку логотип, потім форма"
+
+msgid "Logo height, px"
+msgstr "Висота логотипа, px"
+
+msgid "Logo image"
+msgstr "Зображення логотипа"
+
+msgid "Monospace"
+msgstr "Моноширинний"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "No logo"
+msgstr "Без логотипа"
+
+msgid "On a phone the logo is always above the form."
+msgstr "На телефоні логотип завжди над формою."
+
+msgid "One column"
+msgstr "Одна колонка"
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Outline"
+msgstr "Контурна"
+
+msgid "Ready-made set"
+msgstr "Готовий набір"
+
+msgid "Same for everyone"
+msgstr "Однакова для всіх"
+
+msgid "Second gradient color"
+msgstr "Другий колір градієнта"
+
+msgid "Sections"
+msgstr "Секції"
+
+msgid "Serif"
+msgstr "Із засічками"
+
+msgid "Show the name and description"
+msgstr "Показувати назву й опис"
+
+msgid "Shown when there is room for two sections. Empty — the site tagline."
+msgstr "Видно, коли вміщуються дві секції. Порожньо — короткий опис сайту."
+
+msgid "Site colors"
+msgstr "Кольори сайту"
+
+msgid "Site font"
+msgstr "Шрифт сайту"
+
+msgid "Site logo or icon"
+msgstr "Логотип або значок сайту"
+
+msgid "System"
+msgstr "Системний"
+
+msgid "Shown as"
+msgstr "Показати як"
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid "Text color"
+msgstr "Колір тексту"
+
+msgid "Text under the form"
+msgstr "Текст під формою"
+
+msgid "The first one is the background color."
+msgstr "Перший — колір тла."
+
+msgid "Two sections"
+msgstr "Дві секції"

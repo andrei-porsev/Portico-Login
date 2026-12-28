@@ -1,0 +1,56 @@
+/* Sign-in screens on store pages: extends assets/auth.css and the frame of the design module. */
+
+.portico-shop {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	justify-items: center;
+}
+
+.portico-shop .portico-frame {
+	inline-size: 100%;
+	background: none;
+}
+
+.portico-shop .portico-frame__body {
+	background: none;
+}
+
+.portico-shop .portico-frame__form {
+	padding: 0;
+}
+
+.portico-shop .portico .portico__form {
+	max-inline-size: none;
+	margin: 0;
+}
+
+/* Space for a sticky site header. */
+.portico-shop-anchor {
+	scroll-margin-block-start: 120px;
+}
+
+/* The second factor stands below the "Account details" form, along its left edge. */
+.portico-shop:has(.portico--two-factor) {
+	justify-items: start;
+	margin-block-start: 32px;
+}
+
+.portico-shop .portico-frame__form:has(.portico--two-factor) {
+	grid-template-columns: minmax(0, 500px);
+	justify-content: start;
+}
+
+/* Store themes style all labels and links inside WooCommerce pages. */
+.portico-shop .portico .portico__check {
+	display: flex;
+	padding: 0;
+	font-weight: 400;
+}
+
+.portico-shop .portico .woocommerce-privacy-policy-text {
+	font-size: 14px;
+}
+
+.portico-shop .portico .woocommerce-privacy-policy-text a {
+	color: var(--portico-accent);
+}

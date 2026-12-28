@@ -1,0 +1,271 @@
+/* Look settings in the portico admin: variables come from admin/admin.css. */
+
+.portico-field:has(> .portico-look) {
+	grid-template-columns: minmax(0, 1fr);
+	justify-items: stretch;
+}
+
+.portico-look {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 20px;
+	padding-block-start: 6px;
+}
+
+.portico-look__sets {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(8px, 1.5vw, 16px);
+}
+
+.portico-look__set {
+	position: relative;
+	display: grid;
+	gap: 8px;
+	align-content: start;
+	padding: clamp(6px, 1vw, 10px);
+	border: 1px solid var(--portico-line);
+	border-radius: 8px;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+	cursor: pointer;
+}
+
+.portico-look__set:has(:checked) {
+	border-color: var(--portico-accent);
+	box-shadow: 0 0 0 1px var(--portico-accent);
+}
+
+.portico-look__set:has(:focus-visible) {
+	outline: 2px solid var(--portico-accent);
+	outline-offset: 3px;
+}
+
+.portico-look__set input {
+	position: absolute;
+	inset: 0;
+	inline-size: 100%;
+	block-size: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.portico-look__set svg {
+	display: block;
+	inline-size: 100%;
+	border-radius: 4px;
+	outline: 1px solid var(--portico-line);
+}
+
+.portico-look__set:has(:checked) span::after {
+	color: var(--portico-accent);
+	content: " ✓" / "";
+}
+
+.portico-look__work {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 20px;
+	align-items: start;
+}
+
+.portico-look__group {
+	border: 1px solid var(--portico-line);
+}
+
+.portico-look__group + .portico-look__group {
+	border-block-start: 0;
+}
+
+.portico-look__group:first-child {
+	border-start-start-radius: 8px;
+	border-start-end-radius: 8px;
+}
+
+.portico-look__group:last-child {
+	border-end-start-radius: 8px;
+	border-end-end-radius: 8px;
+}
+
+.portico-look__group summary {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 12px;
+	justify-content: space-between;
+	min-block-size: 44px;
+	padding: 11px 14px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.portico-look__value {
+	color: var(--portico-muted);
+	font-weight: 400;
+}
+
+.portico-look__fields {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 16px;
+	padding: 4px 14px 18px;
+}
+
+.portico-look__fields [hidden] {
+	display: none;
+}
+
+.portico-look__color {
+	display: flex;
+	gap: 8px;
+	inline-size: 100%;
+}
+
+.portico-field .portico-look__color input[type="color"] {
+	flex: none;
+	inline-size: 44px;
+	block-size: 40px;
+	padding: 3px;
+	cursor: pointer;
+}
+
+.portico-field .portico-look__color input[type="text"] {
+	font-family: var(--portico-mono);
+}
+
+.portico-look__image {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.portico-look__picture:empty {
+	display: none;
+}
+
+.portico-look__picture {
+	inline-size: 100%;
+}
+
+.portico-look__picture img {
+	display: block;
+	inline-size: auto;
+	max-inline-size: 100%;
+	block-size: auto;
+	max-block-size: 120px;
+	background: var(--portico-line);
+}
+
+.portico-button.portico-look__ghost {
+	border-color: var(--portico-control);
+	background: var(--portico-panel);
+	color: var(--portico-text);
+}
+
+.portico-button.portico-look__ghost:is(:hover, :active) {
+	background: var(--portico-bg);
+}
+
+.portico-look__preview {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 12px;
+}
+
+.portico-look__bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.portico-look__bar label {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 10px;
+	align-items: center;
+	font-weight: 600;
+}
+
+.portico-field .portico-look__bar select {
+	inline-size: auto;
+	max-inline-size: 100%;
+	padding-inline-end: 36px;
+}
+
+.portico-look__device {
+	display: inline-flex;
+	border: 1px solid var(--portico-control);
+	border-radius: 4px;
+}
+
+.portico-look__device button {
+	min-block-size: 40px;
+	padding: 8px 14px;
+	border: 0;
+	border-radius: 3px;
+	background: transparent;
+	color: var(--portico-text);
+	font: inherit;
+	cursor: pointer;
+}
+
+.portico-look__device [aria-pressed="true"] {
+	background: var(--portico-accent);
+	color: var(--portico-on-accent);
+}
+
+/* The preview window is scaled to the block width: --portico-stage is the block width in px, set by form.js. */
+.portico-look__stage {
+	--portico-scale: calc(var(--portico-stage, 600) / 1440);
+
+	position: relative;
+	block-size: calc(900px * var(--portico-scale));
+	border-radius: 8px;
+	background: var(--portico-bg);
+	outline: 1px solid var(--portico-line);
+	overflow: clip;
+}
+
+.portico-look__stage iframe {
+	position: absolute;
+	inset-block-start: 0;
+	left: 0;
+	inline-size: 1440px;
+	block-size: 900px;
+	border: 0;
+	transform: scale(var(--portico-scale));
+	transform-origin: 0 0;
+}
+
+.portico-look__stage[data-device="phone"] {
+	block-size: 609px;
+}
+
+.portico-look__stage[data-device="phone"] iframe {
+	left: 50%;
+	inline-size: 375px;
+	block-size: 812px;
+	transform: translateX(-50%) scale(0.75);
+	transform-origin: 50% 0;
+}
+
+.portico .portico-look__status {
+	min-block-size: 21px;
+}
+
+.portico .portico-look__status[data-error] {
+	color: var(--portico-error);
+}
+
+@media (width >= 1280px) {
+	.portico-look__work {
+		grid-template-columns: 300px minmax(0, 1fr);
+	}
+
+	.portico-look__preview {
+		position: sticky;
+		inset-block-start: 48px;
+	}
+}
